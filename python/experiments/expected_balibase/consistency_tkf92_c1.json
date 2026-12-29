@@ -1,0 +1,1816 @@
+{
+ "method": "tkf92",
+ "gap_factors": [
+  0.0
+ ],
+ "n_families": 120,
+ "summary": {
+  "g0": {
+   "sp": 0.7998648771962612,
+   "tc": 0.65900202082402,
+   "f1_pairs": 0.3675835088078222
+  }
+ },
+ "rows": [
+  {
+   "family": "BB11001",
+   "n_seqs": 4,
+   "n_pairs": 6,
+   "kind": "soft",
+   "msa_sp_g0": 1.0,
+   "msa_tc_g0": 1.0,
+   "micro_hard_g0": {
+    "e_tp": 174.0,
+    "total_mass": 447.0,
+    "gold": 174,
+    "n_cells": 44617
+   },
+   "time_g0": 1.7415261268615723
+  },
+  {
+   "family": "BB11003",
+   "n_seqs": 3,
+   "n_pairs": 3,
+   "kind": "soft",
+   "msa_sp_g0": 0.740909090909091,
+   "msa_tc_g0": 0.6636363636363637,
+   "micro_hard_g0": {
+    "e_tp": 489.0,
+    "total_mass": 1279.0,
+    "gold": 660,
+    "n_cells": 714984
+   },
+   "time_g0": 3.014343023300171
+  },
+  {
+   "family": "BB11004",
+   "n_seqs": 4,
+   "n_pairs": 6,
+   "kind": "soft",
+   "msa_sp_g0": 0.90625,
+   "msa_tc_g0": 0.8125,
+   "micro_hard_g0": {
+    "e_tp": 87.0,
+    "total_mass": 1798.0,
+    "gold": 96,
+    "n_cells": 1062025
+   },
+   "time_g0": 3.3751792907714844
+  },
+  {
+   "family": "BB11005",
+   "n_seqs": 9,
+   "n_pairs": 36,
+   "kind": "soft",
+   "msa_sp_g0": 0.7184343434343434,
+   "msa_tc_g0": 0.5909090909090909,
+   "micro_hard_g0": {
+    "e_tp": 569.0,
+    "total_mass": 12204.0,
+    "gold": 792,
+    "n_cells": 6010567
+   },
+   "time_g0": 26.007640838623047
+  },
+  {
+   "family": "BB11007",
+   "n_seqs": 9,
+   "n_pairs": 36,
+   "kind": "soft",
+   "msa_sp_g0": 0.9277777777777778,
+   "msa_tc_g0": 0.78,
+   "micro_hard_g0": {
+    "e_tp": 1670.0,
+    "total_mass": 13201.0,
+    "gold": 1800,
+    "n_cells": 6300678
+   },
+   "time_g0": 24.362486600875854
+  },
+  {
+   "family": "BB11009",
+   "n_seqs": 4,
+   "n_pairs": 6,
+   "kind": "soft",
+   "msa_sp_g0": 0.5,
+   "msa_tc_g0": 0.0,
+   "micro_hard_g0": {
+    "e_tp": 12.0,
+    "total_mass": 513.0,
+    "gold": 24,
+    "n_cells": 254298
+   },
+   "time_g0": 2.895134210586548
+  },
+  {
+   "family": "BB11010",
+   "n_seqs": 3,
+   "n_pairs": 3,
+   "kind": "soft",
+   "msa_sp_g0": 0.8297101449275363,
+   "msa_tc_g0": 0.7934782608695652,
+   "micro_hard_g0": {
+    "e_tp": 458.0,
+    "total_mass": 1309.0,
+    "gold": 552,
+    "n_cells": 724224
+   },
+   "time_g0": 1.73443603515625
+  },
+  {
+   "family": "BB11011",
+   "n_seqs": 3,
+   "n_pairs": 3,
+   "kind": "soft",
+   "msa_sp_g0": 0.6,
+   "msa_tc_g0": 0.45714285714285713,
+   "micro_hard_g0": {
+    "e_tp": 63.0,
+    "total_mass": 441.0,
+    "gold": 105,
+    "n_cells": 125552
+   },
+   "time_g0": 0.9771511554718018
+  },
+  {
+   "family": "BB11012",
+   "n_seqs": 4,
+   "n_pairs": 6,
+   "kind": "soft",
+   "msa_sp_g0": 0.9818840579710145,
+   "msa_tc_g0": 0.9637681159420289,
+   "micro_hard_g0": {
+    "e_tp": 813.0,
+    "total_mass": 2006.0,
+    "gold": 828,
+    "n_cells": 793403
+   },
+   "time_g0": 3.3758277893066406
+  },
+  {
+   "family": "BB11013",
+   "n_seqs": 5,
+   "n_pairs": 10,
+   "kind": "soft",
+   "msa_sp_g0": 0.1,
+   "msa_tc_g0": 0.0,
+   "micro_hard_g0": {
+    "e_tp": 13.0,
+    "total_mass": 508.0,
+    "gold": 130,
+    "n_cells": 50443
+   },
+   "time_g0": 3.2042343616485596
+  },
+  {
+   "family": "BB11014",
+   "n_seqs": 5,
+   "n_pairs": 10,
+   "kind": "soft",
+   "msa_sp_g0": 0.58,
+   "msa_tc_g0": 0.1,
+   "micro_hard_g0": {
+    "e_tp": 58.0,
+    "total_mass": 4756.0,
+    "gold": 100,
+    "n_cells": 2912371
+   },
+   "time_g0": 11.081217050552368
+  },
+  {
+   "family": "BB11015",
+   "n_seqs": 3,
+   "n_pairs": 3,
+   "kind": "soft",
+   "msa_sp_g0": 0.7077922077922078,
+   "msa_tc_g0": 0.6038961038961039,
+   "micro_hard_g0": {
+    "e_tp": 327.0,
+    "total_mass": 819.0,
+    "gold": 462,
+    "n_cells": 291807
+   },
+   "time_g0": 1.3790011405944824
+  },
+  {
+   "family": "BB11017",
+   "n_seqs": 3,
+   "n_pairs": 3,
+   "kind": "soft",
+   "msa_sp_g0": 0.8759124087591241,
+   "msa_tc_g0": 0.8248175182481752,
+   "micro_hard_g0": {
+    "e_tp": 360.0,
+    "total_mass": 672.0,
+    "gold": 411,
+    "n_cells": 194491
+   },
+   "time_g0": 1.1294851303100586
+  },
+  {
+   "family": "BB11018",
+   "n_seqs": 12,
+   "n_pairs": 66,
+   "kind": "soft",
+   "msa_sp_g0": 0.9279877425944841,
+   "msa_tc_g0": 0.7752808988764045,
+   "micro_hard_g0": {
+    "e_tp": 5451.0,
+    "total_mass": 25146.0,
+    "gold": 5874,
+    "n_cells": 19770029
+   },
+   "time_g0": 77.61575245857239
+  },
+  {
+   "family": "BB11019",
+   "n_seqs": 8,
+   "n_pairs": 28,
+   "kind": "soft",
+   "msa_sp_g0": 0.7528195488721805,
+   "msa_tc_g0": 0.3684210526315789,
+   "micro_hard_g0": {
+    "e_tp": 801.0,
+    "total_mass": 8142.0,
+    "gold": 1064,
+    "n_cells": 3416597
+   },
+   "time_g0": 19.178738117218018
+  },
+  {
+   "family": "BB11020",
+   "n_seqs": 8,
+   "n_pairs": 28,
+   "kind": "soft",
+   "msa_sp_g0": 0.9141705069124424,
+   "msa_tc_g0": 0.8870967741935484,
+   "micro_hard_g0": {
+    "e_tp": 1587.0,
+    "total_mass": 5160.0,
+    "gold": 1736,
+    "n_cells": 1345191
+   },
+   "time_g0": 15.037489652633667
+  },
+  {
+   "family": "BB11021",
+   "n_seqs": 3,
+   "n_pairs": 3,
+   "kind": "soft",
+   "msa_sp_g0": 0.6744186046511628,
+   "msa_tc_g0": 0.6046511627906976,
+   "micro_hard_g0": {
+    "e_tp": 87.0,
+    "total_mass": 277.0,
+    "gold": 129,
+    "n_cells": 43821
+   },
+   "time_g0": 0.90213942527771
+  },
+  {
+   "family": "BB11023",
+   "n_seqs": 6,
+   "n_pairs": 15,
+   "kind": "soft",
+   "msa_sp_g0": 0.4766666666666667,
+   "msa_tc_g0": 0.15,
+   "micro_hard_g0": {
+    "e_tp": 143.0,
+    "total_mass": 3176.0,
+    "gold": 300,
+    "n_cells": 1429232
+   },
+   "time_g0": 8.652068376541138
+  },
+  {
+   "family": "BB11028",
+   "n_seqs": 9,
+   "n_pairs": 36,
+   "kind": "soft",
+   "msa_sp_g0": 0.6026077097505669,
+   "msa_tc_g0": 0.2857142857142857,
+   "micro_hard_g0": {
+    "e_tp": 1063.0,
+    "total_mass": 3945.0,
+    "gold": 1764,
+    "n_cells": 875731
+   },
+   "time_g0": 15.613420009613037
+  },
+  {
+   "family": "BB11029",
+   "n_seqs": 3,
+   "n_pairs": 3,
+   "kind": "soft",
+   "msa_sp_g0": 0.72,
+   "msa_tc_g0": 0.72,
+   "micro_hard_g0": {
+    "e_tp": 54.0,
+    "total_mass": 225.0,
+    "gold": 75,
+    "n_cells": 30179
+   },
+   "time_g0": 0.8114967346191406
+  },
+  {
+   "family": "BB11030",
+   "n_seqs": 12,
+   "n_pairs": 66,
+   "kind": "soft",
+   "msa_sp_g0": 0.6877247046738573,
+   "msa_tc_g0": 0.3728813559322034,
+   "micro_hard_g0": {
+    "e_tp": 2678.0,
+    "total_mass": 13307.0,
+    "gold": 3894,
+    "n_cells": 5264758
+   },
+   "time_g0": 50.10310459136963
+  },
+  {
+   "family": "BB11031",
+   "n_seqs": 10,
+   "n_pairs": 45,
+   "kind": "soft",
+   "msa_sp_g0": 0.745679012345679,
+   "msa_tc_g0": 0.1111111111111111,
+   "micro_hard_g0": {
+    "e_tp": 1208.0,
+    "total_mass": 12149.0,
+    "gold": 1620,
+    "n_cells": 6502087
+   },
+   "time_g0": 40.12864112854004
+  },
+  {
+   "family": "BB11032",
+   "n_seqs": 8,
+   "n_pairs": 28,
+   "kind": "soft",
+   "msa_sp_g0": 0.9868421052631579,
+   "msa_tc_g0": 0.9473684210526315,
+   "micro_hard_g0": {
+    "e_tp": 525.0,
+    "total_mass": 6080.0,
+    "gold": 532,
+    "n_cells": 2423045
+   },
+   "time_g0": 19.314624547958374
+  },
+  {
+   "family": "BB11035",
+   "n_seqs": 4,
+   "n_pairs": 6,
+   "kind": "soft",
+   "msa_sp_g0": 0.5967741935483871,
+   "msa_tc_g0": 0.45161290322580644,
+   "micro_hard_g0": {
+    "e_tp": 111.0,
+    "total_mass": 416.0,
+    "gold": 186,
+    "n_cells": 51024
+   },
+   "time_g0": 2.323469400405884
+  },
+  {
+   "family": "BB11036",
+   "n_seqs": 6,
+   "n_pairs": 15,
+   "kind": "soft",
+   "msa_sp_g0": 0.767479674796748,
+   "msa_tc_g0": 0.5853658536585366,
+   "micro_hard_g0": {
+    "e_tp": 472.0,
+    "total_mass": 4460.0,
+    "gold": 615,
+    "n_cells": 1950125
+   },
+   "time_g0": 11.353205442428589
+  },
+  {
+   "family": "BB11038",
+   "n_seqs": 6,
+   "n_pairs": 15,
+   "kind": "soft",
+   "msa_sp_g0": 0.9735632183908046,
+   "msa_tc_g0": 0.9310344827586207,
+   "micro_hard_g0": {
+    "e_tp": 847.0,
+    "total_mass": 3598.0,
+    "gold": 870,
+    "n_cells": 1854958
+   },
+   "time_g0": 10.091790437698364
+  },
+  {
+   "family": "BB12001",
+   "n_seqs": 3,
+   "n_pairs": 3,
+   "kind": "soft",
+   "msa_sp_g0": 0.8745247148288974,
+   "msa_tc_g0": 0.8326996197718631,
+   "micro_hard_g0": {
+    "e_tp": 690.0,
+    "total_mass": 1102.0,
+    "gold": 789,
+    "n_cells": 611951
+   },
+   "time_g0": 2.1538846492767334
+  },
+  {
+   "family": "BB12005",
+   "n_seqs": 3,
+   "n_pairs": 3,
+   "kind": "soft",
+   "msa_sp_g0": 0.9605263157894737,
+   "msa_tc_g0": 0.9407894736842105,
+   "micro_hard_g0": {
+    "e_tp": 438.0,
+    "total_mass": 569.0,
+    "gold": 456,
+    "n_cells": 130167
+   },
+   "time_g0": 1.2006480693817139
+  },
+  {
+   "family": "BB12006",
+   "n_seqs": 4,
+   "n_pairs": 6,
+   "kind": "soft",
+   "msa_sp_g0": 0.9636871508379888,
+   "msa_tc_g0": 0.9441340782122905,
+   "micro_hard_g0": {
+    "e_tp": 1035.0,
+    "total_mass": 1323.0,
+    "gold": 1074,
+    "n_cells": 325607
+   },
+   "time_g0": 2.762592315673828
+  },
+  {
+   "family": "BB12008",
+   "n_seqs": 3,
+   "n_pairs": 3,
+   "kind": "soft",
+   "msa_sp_g0": 0.8878101402373247,
+   "msa_tc_g0": 0.8349514563106796,
+   "micro_hard_g0": {
+    "e_tp": 823.0,
+    "total_mass": 1069.0,
+    "gold": 927,
+    "n_cells": 420031
+   },
+   "time_g0": 1.692997694015503
+  },
+  {
+   "family": "BB12014",
+   "n_seqs": 6,
+   "n_pairs": 15,
+   "kind": "soft",
+   "msa_sp_g0": 0.9369369369369369,
+   "msa_tc_g0": 0.8108108108108109,
+   "micro_hard_g0": {
+    "e_tp": 520.0,
+    "total_mass": 872.0,
+    "gold": 555,
+    "n_cells": 65113
+   },
+   "time_g0": 5.831576347351074
+  },
+  {
+   "family": "BB12015",
+   "n_seqs": 4,
+   "n_pairs": 6,
+   "kind": "soft",
+   "msa_sp_g0": 0.9634703196347032,
+   "msa_tc_g0": 0.9315068493150684,
+   "micro_hard_g0": {
+    "e_tp": 422.0,
+    "total_mass": 598.0,
+    "gold": 438,
+    "n_cells": 122381
+   },
+   "time_g0": 2.2108256816864014
+  },
+  {
+   "family": "BB12017",
+   "n_seqs": 4,
+   "n_pairs": 6,
+   "kind": "soft",
+   "msa_sp_g0": 0.9535256410256411,
+   "msa_tc_g0": 0.907051282051282,
+   "micro_hard_g0": {
+    "e_tp": 1785.0,
+    "total_mass": 2548.0,
+    "gold": 1872,
+    "n_cells": 1324627
+   },
+   "time_g0": 4.971042633056641
+  },
+  {
+   "family": "BB12021",
+   "n_seqs": 4,
+   "n_pairs": 6,
+   "kind": "soft",
+   "msa_sp_g0": 0.9052287581699346,
+   "msa_tc_g0": 0.8431372549019608,
+   "micro_hard_g0": {
+    "e_tp": 277.0,
+    "total_mass": 419.0,
+    "gold": 306,
+    "n_cells": 34136
+   },
+   "time_g0": 1.4247474670410156
+  },
+  {
+   "family": "BB12026",
+   "n_seqs": 3,
+   "n_pairs": 3,
+   "kind": "soft",
+   "msa_sp_g0": 0.8855721393034826,
+   "msa_tc_g0": 0.8308457711442786,
+   "micro_hard_g0": {
+    "e_tp": 534.0,
+    "total_mass": 690.0,
+    "gold": 603,
+    "n_cells": 188489
+   },
+   "time_g0": 1.2027430534362793
+  },
+  {
+   "family": "BB12028",
+   "n_seqs": 4,
+   "n_pairs": 6,
+   "kind": "soft",
+   "msa_sp_g0": 0.859538784067086,
+   "msa_tc_g0": 0.7735849056603774,
+   "micro_hard_g0": {
+    "e_tp": 820.0,
+    "total_mass": 1200.0,
+    "gold": 954,
+    "n_cells": 413015
+   },
+   "time_g0": 2.6540980339050293
+  },
+  {
+   "family": "BB12032",
+   "n_seqs": 5,
+   "n_pairs": 10,
+   "kind": "soft",
+   "msa_sp_g0": 0.9555555555555556,
+   "msa_tc_g0": 0.8888888888888888,
+   "micro_hard_g0": {
+    "e_tp": 172.0,
+    "total_mass": 567.0,
+    "gold": 180,
+    "n_cells": 37931
+   },
+   "time_g0": 3.5532193183898926
+  },
+  {
+   "family": "BB12033",
+   "n_seqs": 3,
+   "n_pairs": 3,
+   "kind": "soft",
+   "msa_sp_g0": 0.7733333333333333,
+   "msa_tc_g0": 0.6622222222222223,
+   "micro_hard_g0": {
+    "e_tp": 522.0,
+    "total_mass": 987.0,
+    "gold": 675,
+    "n_cells": 480827
+   },
+   "time_g0": 1.829702615737915
+  },
+  {
+   "family": "BB12036",
+   "n_seqs": 7,
+   "n_pairs": 21,
+   "kind": "soft",
+   "msa_sp_g0": 1.0,
+   "msa_tc_g0": 1.0,
+   "micro_hard_g0": {
+    "e_tp": 1554.0,
+    "total_mass": 4094.0,
+    "gold": 1554,
+    "n_cells": 921718
+   },
+   "time_g0": 6.3931403160095215
+  },
+  {
+   "family": "BB12037",
+   "n_seqs": 3,
+   "n_pairs": 3,
+   "kind": "soft",
+   "msa_sp_g0": 0.9518716577540107,
+   "msa_tc_g0": 0.9331550802139037,
+   "micro_hard_g0": {
+    "e_tp": 1068.0,
+    "total_mass": 1514.0,
+    "gold": 1122,
+    "n_cells": 866091
+   },
+   "time_g0": 2.3004534244537354
+  },
+  {
+   "family": "BB12041",
+   "n_seqs": 3,
+   "n_pairs": 3,
+   "kind": "soft",
+   "msa_sp_g0": 0.8282828282828283,
+   "msa_tc_g0": 0.7424242424242424,
+   "micro_hard_g0": {
+    "e_tp": 164.0,
+    "total_mass": 305.0,
+    "gold": 198,
+    "n_cells": 35857
+   },
+   "time_g0": 0.963355302810669
+  },
+  {
+   "family": "BB20001",
+   "n_seqs": 3,
+   "n_pairs": 3,
+   "kind": "soft",
+   "msa_sp_g0": 0.9829059829059829,
+   "msa_tc_g0": 0.9743589743589743,
+   "micro_hard_g0": {
+    "e_tp": 115.0,
+    "total_mass": 218.0,
+    "gold": 117,
+    "n_cells": 19644
+   },
+   "time_g0": 0.6972477436065674
+  },
+  {
+   "family": "BB20002",
+   "n_seqs": 4,
+   "n_pairs": 6,
+   "kind": "soft",
+   "msa_sp_g0": 0.3333333333333333,
+   "msa_tc_g0": 0.0,
+   "micro_hard_g0": {
+    "e_tp": 20.0,
+    "total_mass": 340.0,
+    "gold": 60,
+    "n_cells": 61653
+   },
+   "time_g0": 2.185743570327759
+  },
+  {
+   "family": "BB20005",
+   "n_seqs": 7,
+   "n_pairs": 21,
+   "kind": "soft",
+   "msa_sp_g0": 0.7746031746031746,
+   "msa_tc_g0": 0.6666666666666666,
+   "micro_hard_g0": {
+    "e_tp": 488.0,
+    "total_mass": 6893.0,
+    "gold": 630,
+    "n_cells": 3401328
+   },
+   "time_g0": 9.18273377418518
+  },
+  {
+   "family": "BB20006",
+   "n_seqs": 4,
+   "n_pairs": 6,
+   "kind": "soft",
+   "msa_sp_g0": 0.8232758620689655,
+   "msa_tc_g0": 0.6637931034482759,
+   "micro_hard_g0": {
+    "e_tp": 573.0,
+    "total_mass": 1374.0,
+    "gold": 696,
+    "n_cells": 363462
+   },
+   "time_g0": 2.6204330921173096
+  },
+  {
+   "family": "BB20007",
+   "n_seqs": 11,
+   "n_pairs": 55,
+   "kind": "soft",
+   "msa_sp_g0": 0.9737373737373738,
+   "msa_tc_g0": 0.9333333333333333,
+   "micro_hard_g0": {
+    "e_tp": 2410.0,
+    "total_mass": 20282.0,
+    "gold": 2475,
+    "n_cells": 9452596
+   },
+   "time_g0": 27.522769451141357
+  },
+  {
+   "family": "BB20008",
+   "n_seqs": 8,
+   "n_pairs": 28,
+   "kind": "soft",
+   "msa_sp_g0": 0.9458128078817734,
+   "msa_tc_g0": 0.8620689655172413,
+   "micro_hard_g0": {
+    "e_tp": 768.0,
+    "total_mass": 2662.0,
+    "gold": 812,
+    "n_cells": 307178
+   },
+   "time_g0": 9.137495756149292
+  },
+  {
+   "family": "BB20010",
+   "n_seqs": 3,
+   "n_pairs": 3,
+   "kind": "soft",
+   "msa_sp_g0": 0.7918313570487484,
+   "msa_tc_g0": 0.691699604743083,
+   "micro_hard_g0": {
+    "e_tp": 601.0,
+    "total_mass": 1562.0,
+    "gold": 759,
+    "n_cells": 1071881
+   },
+   "time_g0": 2.6263222694396973
+  },
+  {
+   "family": "BB20014",
+   "n_seqs": 3,
+   "n_pairs": 3,
+   "kind": "soft",
+   "msa_sp_g0": 0.6,
+   "msa_tc_g0": 0.45714285714285713,
+   "micro_hard_g0": {
+    "e_tp": 63.0,
+    "total_mass": 441.0,
+    "gold": 105,
+    "n_cells": 125552
+   },
+   "time_g0": 0.24454569816589355
+  },
+  {
+   "family": "BB20015",
+   "n_seqs": 4,
+   "n_pairs": 6,
+   "kind": "soft",
+   "msa_sp_g0": 0.045454545454545456,
+   "msa_tc_g0": 0.0,
+   "micro_hard_g0": {
+    "e_tp": 3.0,
+    "total_mass": 354.0,
+    "gold": 66,
+    "n_cells": 34786
+   },
+   "time_g0": 0.13292574882507324
+  },
+  {
+   "family": "BB20017",
+   "n_seqs": 3,
+   "n_pairs": 3,
+   "kind": "soft",
+   "msa_sp_g0": 0.5555555555555556,
+   "msa_tc_g0": 0.4666666666666667,
+   "micro_hard_g0": {
+    "e_tp": 25.0,
+    "total_mass": 1437.0,
+    "gold": 45,
+    "n_cells": 920495
+   },
+   "time_g0": 2.7294342517852783
+  },
+  {
+   "family": "BB20018",
+   "n_seqs": 5,
+   "n_pairs": 10,
+   "kind": "soft",
+   "msa_sp_g0": 0.9458823529411765,
+   "msa_tc_g0": 0.8647058823529412,
+   "micro_hard_g0": {
+    "e_tp": 1608.0,
+    "total_mass": 2986.0,
+    "gold": 1700,
+    "n_cells": 991819
+   },
+   "time_g0": 4.502871513366699
+  },
+  {
+   "family": "BB20021",
+   "n_seqs": 5,
+   "n_pairs": 10,
+   "kind": "soft",
+   "msa_sp_g0": 0.6401960784313725,
+   "msa_tc_g0": 0.4803921568627451,
+   "micro_hard_g0": {
+    "e_tp": 653.0,
+    "total_mass": 3398.0,
+    "gold": 1020,
+    "n_cells": 2832083
+   },
+   "time_g0": 5.226372957229614
+  },
+  {
+   "family": "BB20022",
+   "n_seqs": 4,
+   "n_pairs": 6,
+   "kind": "soft",
+   "msa_sp_g0": 0.7457264957264957,
+   "msa_tc_g0": 0.5512820512820513,
+   "micro_hard_g0": {
+    "e_tp": 349.0,
+    "total_mass": 1818.0,
+    "gold": 468,
+    "n_cells": 722866
+   },
+   "time_g0": 3.105996608734131
+  },
+  {
+   "family": "BB20023",
+   "n_seqs": 8,
+   "n_pairs": 28,
+   "kind": "soft",
+   "msa_sp_g0": 0.8606442577030813,
+   "msa_tc_g0": 0.7450980392156863,
+   "micro_hard_g0": {
+    "e_tp": 1229.0,
+    "total_mass": 5328.0,
+    "gold": 1428,
+    "n_cells": 1377367
+   },
+   "time_g0": 13.185142517089844
+  },
+  {
+   "family": "BB20028",
+   "n_seqs": 6,
+   "n_pairs": 15,
+   "kind": "soft",
+   "msa_sp_g0": 0.9453815261044177,
+   "msa_tc_g0": 0.8433734939759037,
+   "micro_hard_g0": {
+    "e_tp": 1177.0,
+    "total_mass": 3879.0,
+    "gold": 1245,
+    "n_cells": 1613191
+   },
+   "time_g0": 7.535479545593262
+  },
+  {
+   "family": "BB20030",
+   "n_seqs": 4,
+   "n_pairs": 6,
+   "kind": "soft",
+   "msa_sp_g0": 0.2222222222222222,
+   "msa_tc_g0": 0.0,
+   "micro_hard_g0": {
+    "e_tp": 16.0,
+    "total_mass": 468.0,
+    "gold": 72,
+    "n_cells": 45675
+   },
+   "time_g0": 2.015918493270874
+  },
+  {
+   "family": "BB20033",
+   "n_seqs": 3,
+   "n_pairs": 3,
+   "kind": "soft",
+   "msa_sp_g0": 0.9333333333333333,
+   "msa_tc_g0": 0.9,
+   "micro_hard_g0": {
+    "e_tp": 28.0,
+    "total_mass": 224.0,
+    "gold": 30,
+    "n_cells": 25670
+   },
+   "time_g0": 0.6597986221313477
+  },
+  {
+   "family": "BB20034",
+   "n_seqs": 7,
+   "n_pairs": 21,
+   "kind": "soft",
+   "msa_sp_g0": 0.6307277628032345,
+   "msa_tc_g0": 0.3113207547169811,
+   "micro_hard_g0": {
+    "e_tp": 1404.0,
+    "total_mass": 4207.0,
+    "gold": 2226,
+    "n_cells": 1610563
+   },
+   "time_g0": 10.586060762405396
+  },
+  {
+   "family": "BB20035",
+   "n_seqs": 7,
+   "n_pairs": 21,
+   "kind": "soft",
+   "msa_sp_g0": 0.7840834964122635,
+   "msa_tc_g0": 0.547945205479452,
+   "micro_hard_g0": {
+    "e_tp": 1202.0,
+    "total_mass": 4482.0,
+    "gold": 1533,
+    "n_cells": 1634777
+   },
+   "time_g0": 4.283207178115845
+  },
+  {
+   "family": "BB20036",
+   "n_seqs": 5,
+   "n_pairs": 10,
+   "kind": "soft",
+   "msa_sp_g0": 0.43,
+   "msa_tc_g0": 0.0,
+   "micro_hard_g0": {
+    "e_tp": 43.0,
+    "total_mass": 893.0,
+    "gold": 100,
+    "n_cells": 147063
+   },
+   "time_g0": 4.021362781524658
+  },
+  {
+   "family": "BB20038",
+   "n_seqs": 3,
+   "n_pairs": 3,
+   "kind": "soft",
+   "msa_sp_g0": 0.375,
+   "msa_tc_g0": 0.375,
+   "micro_hard_g0": {
+    "e_tp": 18.0,
+    "total_mass": 255.0,
+    "gold": 48,
+    "n_cells": 32738
+   },
+   "time_g0": 1.0139141082763672
+  },
+  {
+   "family": "BB20039",
+   "n_seqs": 5,
+   "n_pairs": 10,
+   "kind": "soft",
+   "msa_sp_g0": 0.5958904109589042,
+   "msa_tc_g0": 0.3561643835616438,
+   "micro_hard_g0": {
+    "e_tp": 435.0,
+    "total_mass": 2887.0,
+    "gold": 730,
+    "n_cells": 1299605
+   },
+   "time_g0": 5.2600038051605225
+  },
+  {
+   "family": "BB30001",
+   "n_seqs": 6,
+   "n_pairs": 15,
+   "kind": "soft",
+   "msa_sp_g0": 0.9669398907103826,
+   "msa_tc_g0": 0.9057377049180327,
+   "micro_hard_g0": {
+    "e_tp": 3539.0,
+    "total_mass": 6731.0,
+    "gold": 3660,
+    "n_cells": 3577927
+   },
+   "time_g0": 11.106395483016968
+  },
+  {
+   "family": "BB30002",
+   "n_seqs": 4,
+   "n_pairs": 6,
+   "kind": "soft",
+   "msa_sp_g0": 0.7003058103975535,
+   "msa_tc_g0": 0.5229357798165137,
+   "micro_hard_g0": {
+    "e_tp": 458.0,
+    "total_mass": 2174.0,
+    "gold": 654,
+    "n_cells": 1159075
+   },
+   "time_g0": 2.651700019836426
+  },
+  {
+   "family": "BB30003",
+   "n_seqs": 6,
+   "n_pairs": 15,
+   "kind": "soft",
+   "msa_sp_g0": 0.6904761904761905,
+   "msa_tc_g0": 0.35714285714285715,
+   "micro_hard_g0": {
+    "e_tp": 145.0,
+    "total_mass": 5214.0,
+    "gold": 210,
+    "n_cells": 2637847
+   },
+   "time_g0": 7.296968698501587
+  },
+  {
+   "family": "BB30004",
+   "n_seqs": 3,
+   "n_pairs": 3,
+   "kind": "soft",
+   "msa_sp_g0": 0.7407407407407407,
+   "msa_tc_g0": 0.6111111111111112,
+   "micro_hard_g0": {
+    "e_tp": 360.0,
+    "total_mass": 1076.0,
+    "gold": 486,
+    "n_cells": 638711
+   },
+   "time_g0": 1.8660447597503662
+  },
+  {
+   "family": "BB30005",
+   "n_seqs": 10,
+   "n_pairs": 45,
+   "kind": "soft",
+   "msa_sp_g0": 0.9447154471544715,
+   "msa_tc_g0": 0.8536585365853658,
+   "micro_hard_g0": {
+    "e_tp": 1743.0,
+    "total_mass": 16253.0,
+    "gold": 1845,
+    "n_cells": 7679176
+   },
+   "time_g0": 16.77582597732544
+  },
+  {
+   "family": "BB30006",
+   "n_seqs": 12,
+   "n_pairs": 66,
+   "kind": "soft",
+   "msa_sp_g0": 0.8333333333333334,
+   "msa_tc_g0": 0.0,
+   "micro_hard_g0": {
+    "e_tp": 220.0,
+    "total_mass": 6298.0,
+    "gold": 264,
+    "n_cells": 882789
+   },
+   "time_g0": 14.569945812225342
+  },
+  {
+   "family": "BB30010",
+   "n_seqs": 3,
+   "n_pairs": 3,
+   "kind": "soft",
+   "msa_sp_g0": 0.5555555555555556,
+   "msa_tc_g0": 0.4666666666666667,
+   "micro_hard_g0": {
+    "e_tp": 25.0,
+    "total_mass": 1437.0,
+    "gold": 45,
+    "n_cells": 920495
+   },
+   "time_g0": 2.9325008392333984
+  },
+  {
+   "family": "BB30011",
+   "n_seqs": 4,
+   "n_pairs": 6,
+   "kind": "soft",
+   "msa_sp_g0": 0.9148936170212766,
+   "msa_tc_g0": 0.8297872340425532,
+   "micro_hard_g0": {
+    "e_tp": 774.0,
+    "total_mass": 1777.0,
+    "gold": 846,
+    "n_cells": 596813
+   },
+   "time_g0": 0.7570443153381348
+  },
+  {
+   "family": "BB30012",
+   "n_seqs": 4,
+   "n_pairs": 6,
+   "kind": "soft",
+   "msa_sp_g0": 1.0,
+   "msa_tc_g0": 1.0,
+   "micro_hard_g0": {
+    "e_tp": 102.0,
+    "total_mass": 1859.0,
+    "gold": 102,
+    "n_cells": 980327
+   },
+   "time_g0": 3.4444739818573
+  },
+  {
+   "family": "BB30013",
+   "n_seqs": 4,
+   "n_pairs": 6,
+   "kind": "soft",
+   "msa_sp_g0": 0.8,
+   "msa_tc_g0": 0.6,
+   "micro_hard_g0": {
+    "e_tp": 48.0,
+    "total_mass": 2200.0,
+    "gold": 60,
+    "n_cells": 2018789
+   },
+   "time_g0": 5.116817951202393
+  },
+  {
+   "family": "BB30014",
+   "n_seqs": 3,
+   "n_pairs": 3,
+   "kind": "soft",
+   "msa_sp_g0": 0.9369369369369369,
+   "msa_tc_g0": 0.9324324324324325,
+   "micro_hard_g0": {
+    "e_tp": 208.0,
+    "total_mass": 563.0,
+    "gold": 222,
+    "n_cells": 143604
+   },
+   "time_g0": 0.8674781322479248
+  },
+  {
+   "family": "BB30015",
+   "n_seqs": 5,
+   "n_pairs": 10,
+   "kind": "soft",
+   "msa_sp_g0": 0.9096774193548387,
+   "msa_tc_g0": 0.7741935483870968,
+   "micro_hard_g0": {
+    "e_tp": 282.0,
+    "total_mass": 969.0,
+    "gold": 310,
+    "n_cells": 111152
+   },
+   "time_g0": 3.357313394546509
+  },
+  {
+   "family": "BB30017",
+   "n_seqs": 4,
+   "n_pairs": 6,
+   "kind": "soft",
+   "msa_sp_g0": 0.4604519774011299,
+   "msa_tc_g0": 0.22033898305084745,
+   "micro_hard_g0": {
+    "e_tp": 163.0,
+    "total_mass": 1323.0,
+    "gold": 354,
+    "n_cells": 444381
+   },
+   "time_g0": 2.01003098487854
+  },
+  {
+   "family": "BB30022",
+   "n_seqs": 3,
+   "n_pairs": 3,
+   "kind": "soft",
+   "msa_sp_g0": 0.9333333333333333,
+   "msa_tc_g0": 0.9,
+   "micro_hard_g0": {
+    "e_tp": 28.0,
+    "total_mass": 224.0,
+    "gold": 30,
+    "n_cells": 25670
+   },
+   "time_g0": 0.0857534408569336
+  },
+  {
+   "family": "BB30023",
+   "n_seqs": 8,
+   "n_pairs": 28,
+   "kind": "soft",
+   "msa_sp_g0": 0.7146103896103896,
+   "msa_tc_g0": 0.22727272727272727,
+   "micro_hard_g0": {
+    "e_tp": 2201.0,
+    "total_mass": 6253.0,
+    "gold": 3080,
+    "n_cells": 2093519
+   },
+   "time_g0": 13.71636152267456
+  },
+  {
+   "family": "BB30024",
+   "n_seqs": 7,
+   "n_pairs": 21,
+   "kind": "soft",
+   "msa_sp_g0": 0.8448540706605223,
+   "msa_tc_g0": 0.7741935483870968,
+   "micro_hard_g0": {
+    "e_tp": 550.0,
+    "total_mass": 4660.0,
+    "gold": 651,
+    "n_cells": 1768847
+   },
+   "time_g0": 4.550724267959595
+  },
+  {
+   "family": "BB30025",
+   "n_seqs": 6,
+   "n_pairs": 15,
+   "kind": "soft",
+   "msa_sp_g0": 0.5625,
+   "msa_tc_g0": 0.3125,
+   "micro_hard_g0": {
+    "e_tp": 135.0,
+    "total_mass": 1302.0,
+    "gold": 240,
+    "n_cells": 167193
+   },
+   "time_g0": 5.827964782714844
+  },
+  {
+   "family": "BB30026",
+   "n_seqs": 4,
+   "n_pairs": 6,
+   "kind": "soft",
+   "msa_sp_g0": 0.7756813417190775,
+   "msa_tc_g0": 0.7169811320754716,
+   "micro_hard_g0": {
+    "e_tp": 740.0,
+    "total_mass": 2248.0,
+    "gold": 954,
+    "n_cells": 1201113
+   },
+   "time_g0": 4.697747707366943
+  },
+  {
+   "family": "BB30027",
+   "n_seqs": 6,
+   "n_pairs": 15,
+   "kind": "soft",
+   "msa_sp_g0": 0.48205128205128206,
+   "msa_tc_g0": 0.0,
+   "micro_hard_g0": {
+    "e_tp": 94.0,
+    "total_mass": 932.0,
+    "gold": 195,
+    "n_cells": 170141
+   },
+   "time_g0": 6.119244813919067
+  },
+  {
+   "family": "BB30028",
+   "n_seqs": 3,
+   "n_pairs": 3,
+   "kind": "soft",
+   "msa_sp_g0": 0.688034188034188,
+   "msa_tc_g0": 0.5897435897435898,
+   "micro_hard_g0": {
+    "e_tp": 161.0,
+    "total_mass": 887.0,
+    "gold": 234,
+    "n_cells": 422794
+   },
+   "time_g0": 0.6891729831695557
+  },
+  {
+   "family": "BB30030",
+   "n_seqs": 6,
+   "n_pairs": 15,
+   "kind": "soft",
+   "msa_sp_g0": 0.9706666666666667,
+   "msa_tc_g0": 0.92,
+   "micro_hard_g0": {
+    "e_tp": 1092.0,
+    "total_mass": 3627.0,
+    "gold": 1125,
+    "n_cells": 1227022
+   },
+   "time_g0": 7.1832594871521
+  },
+  {
+   "family": "BB40006",
+   "n_seqs": 4,
+   "n_pairs": 6,
+   "kind": "soft",
+   "msa_sp_g0": 0.8646616541353384,
+   "msa_tc_g0": 0.7969924812030075,
+   "micro_hard_g0": {
+    "e_tp": 690.0,
+    "total_mass": 2046.0,
+    "gold": 798,
+    "n_cells": 863925
+   },
+   "time_g0": 2.2090981006622314
+  },
+  {
+   "family": "BB40008",
+   "n_seqs": 3,
+   "n_pairs": 3,
+   "kind": "soft",
+   "msa_sp_g0": 0.7407407407407407,
+   "msa_tc_g0": 0.6111111111111112,
+   "micro_hard_g0": {
+    "e_tp": 360.0,
+    "total_mass": 1076.0,
+    "gold": 486,
+    "n_cells": 638711
+   },
+   "time_g0": 1.0931658744812012
+  },
+  {
+   "family": "BB40009",
+   "n_seqs": 8,
+   "n_pairs": 28,
+   "kind": "soft",
+   "msa_sp_g0": 0.9309006211180124,
+   "msa_tc_g0": 0.7608695652173914,
+   "micro_hard_g0": {
+    "e_tp": 1199.0,
+    "total_mass": 10311.0,
+    "gold": 1288,
+    "n_cells": 4551227
+   },
+   "time_g0": 7.684229135513306
+  },
+  {
+   "family": "BB40012",
+   "n_seqs": 4,
+   "n_pairs": 6,
+   "kind": "soft",
+   "msa_sp_g0": 0.7797619047619048,
+   "msa_tc_g0": 0.7,
+   "micro_hard_g0": {
+    "e_tp": 655.0,
+    "total_mass": 1514.0,
+    "gold": 840,
+    "n_cells": 528493
+   },
+   "time_g0": 3.1662561893463135
+  },
+  {
+   "family": "BB40013",
+   "n_seqs": 8,
+   "n_pairs": 28,
+   "kind": "soft",
+   "msa_sp_g0": 0.75,
+   "msa_tc_g0": 0.0,
+   "micro_hard_g0": {
+    "e_tp": 84.0,
+    "total_mass": 2575.0,
+    "gold": 112,
+    "n_cells": 647136
+   },
+   "time_g0": 5.598569631576538
+  },
+  {
+   "family": "BB40014",
+   "n_seqs": 3,
+   "n_pairs": 3,
+   "kind": "soft",
+   "msa_sp_g0": 0.8409785932721713,
+   "msa_tc_g0": 0.7660550458715596,
+   "micro_hard_g0": {
+    "e_tp": 550.0,
+    "total_mass": 831.0,
+    "gold": 654,
+    "n_cells": 279581
+   },
+   "time_g0": 1.3421411514282227
+  },
+  {
+   "family": "BB40016",
+   "n_seqs": 7,
+   "n_pairs": 21,
+   "kind": "soft",
+   "msa_sp_g0": 1.0,
+   "msa_tc_g0": 1.0,
+   "micro_hard_g0": {
+    "e_tp": 462.0,
+    "total_mass": 2097.0,
+    "gold": 462,
+    "n_cells": 333695
+   },
+   "time_g0": 9.703399419784546
+  },
+  {
+   "family": "BB40017",
+   "n_seqs": 7,
+   "n_pairs": 21,
+   "kind": "soft",
+   "msa_sp_g0": 1.0,
+   "msa_tc_g0": 1.0,
+   "micro_hard_g0": {
+    "e_tp": 462.0,
+    "total_mass": 2097.0,
+    "gold": 462,
+    "n_cells": 333695
+   },
+   "time_g0": 0.8576381206512451
+  },
+  {
+   "family": "BB40018",
+   "n_seqs": 3,
+   "n_pairs": 3,
+   "kind": "soft",
+   "msa_sp_g0": 0.8888888888888888,
+   "msa_tc_g0": 0.8333333333333334,
+   "micro_hard_g0": {
+    "e_tp": 64.0,
+    "total_mass": 305.0,
+    "gold": 72,
+    "n_cells": 36137
+   },
+   "time_g0": 1.062699794769287
+  },
+  {
+   "family": "BB40019",
+   "n_seqs": 3,
+   "n_pairs": 3,
+   "kind": "soft",
+   "msa_sp_g0": 0.9230769230769231,
+   "msa_tc_g0": 0.8901098901098901,
+   "micro_hard_g0": {
+    "e_tp": 1008.0,
+    "total_mass": 1293.0,
+    "gold": 1092,
+    "n_cells": 644428
+   },
+   "time_g0": 2.1617915630340576
+  },
+  {
+   "family": "BB40022",
+   "n_seqs": 5,
+   "n_pairs": 10,
+   "kind": "soft",
+   "msa_sp_g0": 1.0,
+   "msa_tc_g0": 1.0,
+   "micro_hard_g0": {
+    "e_tp": 420.0,
+    "total_mass": 815.0,
+    "gold": 420,
+    "n_cells": 101874
+   },
+   "time_g0": 3.5812458992004395
+  },
+  {
+   "family": "BB40023",
+   "n_seqs": 4,
+   "n_pairs": 6,
+   "kind": "soft",
+   "msa_sp_g0": 0.9444444444444444,
+   "msa_tc_g0": 0.8888888888888888,
+   "micro_hard_g0": {
+    "e_tp": 51.0,
+    "total_mass": 2802.0,
+    "gold": 54,
+    "n_cells": 1601893
+   },
+   "time_g0": 3.5538034439086914
+  },
+  {
+   "family": "BB40026",
+   "n_seqs": 6,
+   "n_pairs": 15,
+   "kind": "soft",
+   "msa_sp_g0": 0.823076923076923,
+   "msa_tc_g0": 0.5865384615384616,
+   "micro_hard_g0": {
+    "e_tp": 1284.0,
+    "total_mass": 5608.0,
+    "gold": 1560,
+    "n_cells": 4177007
+   },
+   "time_g0": 11.275338411331177
+  },
+  {
+   "family": "BB40027",
+   "n_seqs": 7,
+   "n_pairs": 21,
+   "kind": "soft",
+   "msa_sp_g0": 0.803088803088803,
+   "msa_tc_g0": 0.5540540540540541,
+   "micro_hard_g0": {
+    "e_tp": 1248.0,
+    "total_mass": 6180.0,
+    "gold": 1554,
+    "n_cells": 2425589
+   },
+   "time_g0": 7.996129989624023
+  },
+  {
+   "family": "BB40028",
+   "n_seqs": 3,
+   "n_pairs": 3,
+   "kind": "soft",
+   "msa_sp_g0": 0.8855721393034826,
+   "msa_tc_g0": 0.8308457711442786,
+   "micro_hard_g0": {
+    "e_tp": 534.0,
+    "total_mass": 690.0,
+    "gold": 603,
+    "n_cells": 188489
+   },
+   "time_g0": 0.39186954498291016
+  },
+  {
+   "family": "BB40029",
+   "n_seqs": 9,
+   "n_pairs": 36,
+   "kind": "soft",
+   "msa_sp_g0": 0.9482758620689655,
+   "msa_tc_g0": 0.8620689655172413,
+   "micro_hard_g0": {
+    "e_tp": 1980.0,
+    "total_mass": 3361.0,
+    "gold": 2088,
+    "n_cells": 413360
+   },
+   "time_g0": 11.950783014297485
+  },
+  {
+   "family": "BB40030",
+   "n_seqs": 3,
+   "n_pairs": 3,
+   "kind": "soft",
+   "msa_sp_g0": 0.8888888888888888,
+   "msa_tc_g0": 0.8585858585858586,
+   "micro_hard_g0": {
+    "e_tp": 264.0,
+    "total_mass": 621.0,
+    "gold": 297,
+    "n_cells": 218461
+   },
+   "time_g0": 1.2189745903015137
+  },
+  {
+   "family": "BB40036",
+   "n_seqs": 5,
+   "n_pairs": 10,
+   "kind": "soft",
+   "msa_sp_g0": 0.981151832460733,
+   "msa_tc_g0": 0.9528795811518325,
+   "micro_hard_g0": {
+    "e_tp": 1874.0,
+    "total_mass": 2758.0,
+    "gold": 1910,
+    "n_cells": 1140885
+   },
+   "time_g0": 5.194234132766724
+  },
+  {
+   "family": "BB40038",
+   "n_seqs": 4,
+   "n_pairs": 6,
+   "kind": "soft",
+   "msa_sp_g0": 0.8947368421052632,
+   "msa_tc_g0": 0.8596491228070176,
+   "micro_hard_g0": {
+    "e_tp": 306.0,
+    "total_mass": 557.0,
+    "gold": 342,
+    "n_cells": 65801
+   },
+   "time_g0": 0.9603981971740723
+  },
+  {
+   "family": "BB40039",
+   "n_seqs": 5,
+   "n_pairs": 10,
+   "kind": "soft",
+   "msa_sp_g0": 0.94106463878327,
+   "msa_tc_g0": 0.8631178707224335,
+   "micro_hard_g0": {
+    "e_tp": 2475.0,
+    "total_mass": 4736.0,
+    "gold": 2630,
+    "n_cells": 2802045
+   },
+   "time_g0": 11.045538902282715
+  },
+  {
+   "family": "BB40042",
+   "n_seqs": 9,
+   "n_pairs": 36,
+   "kind": "soft",
+   "msa_sp_g0": 0.9399038461538461,
+   "msa_tc_g0": 0.7884615384615384,
+   "micro_hard_g0": {
+    "e_tp": 3519.0,
+    "total_mass": 8341.0,
+    "gold": 3744,
+    "n_cells": 2372687
+   },
+   "time_g0": 15.599302053451538
+  },
+  {
+   "family": "BB40043",
+   "n_seqs": 5,
+   "n_pairs": 10,
+   "kind": "soft",
+   "msa_sp_g0": 0.9,
+   "msa_tc_g0": 0.7741935483870968,
+   "micro_hard_g0": {
+    "e_tp": 279.0,
+    "total_mass": 2292.0,
+    "gold": 310,
+    "n_cells": 865455
+   },
+   "time_g0": 3.906491756439209
+  },
+  {
+   "family": "BB40044",
+   "n_seqs": 5,
+   "n_pairs": 10,
+   "kind": "soft",
+   "msa_sp_g0": 0.6,
+   "msa_tc_g0": 0.0,
+   "micro_hard_g0": {
+    "e_tp": 162.0,
+    "total_mass": 1031.0,
+    "gold": 270,
+    "n_cells": 171971
+   },
+   "time_g0": 3.5604403018951416
+  },
+  {
+   "family": "BB40045",
+   "n_seqs": 3,
+   "n_pairs": 3,
+   "kind": "soft",
+   "msa_sp_g0": 0.8282828282828283,
+   "msa_tc_g0": 0.7424242424242424,
+   "micro_hard_g0": {
+    "e_tp": 164.0,
+    "total_mass": 305.0,
+    "gold": 198,
+    "n_cells": 35857
+   },
+   "time_g0": 0.10097908973693848
+  },
+  {
+   "family": "BB40049",
+   "n_seqs": 3,
+   "n_pairs": 3,
+   "kind": "soft",
+   "msa_sp_g0": 0.9691358024691358,
+   "msa_tc_g0": 0.9537037037037037,
+   "micro_hard_g0": {
+    "e_tp": 314.0,
+    "total_mass": 753.0,
+    "gold": 324,
+    "n_cells": 232875
+   },
+   "time_g0": 0.9632833003997803
+  },
+  {
+   "family": "BB50001",
+   "n_seqs": 3,
+   "n_pairs": 3,
+   "kind": "soft",
+   "msa_sp_g0": 0.3333333333333333,
+   "msa_tc_g0": 0.0,
+   "micro_hard_g0": {
+    "e_tp": 21.0,
+    "total_mass": 1090.0,
+    "gold": 63,
+    "n_cells": 517770
+   },
+   "time_g0": 2.2672433853149414
+  },
+  {
+   "family": "BB50002",
+   "n_seqs": 9,
+   "n_pairs": 36,
+   "kind": "soft",
+   "msa_sp_g0": 1.0,
+   "msa_tc_g0": 1.0,
+   "micro_hard_g0": {
+    "e_tp": 180.0,
+    "total_mass": 9451.0,
+    "gold": 180,
+    "n_cells": 6229318
+   },
+   "time_g0": 39.30890655517578
+  },
+  {
+   "family": "BB50004",
+   "n_seqs": 3,
+   "n_pairs": 3,
+   "kind": "soft",
+   "msa_sp_g0": 1.0,
+   "msa_tc_g0": 1.0,
+   "micro_hard_g0": {
+    "e_tp": 318.0,
+    "total_mass": 1176.0,
+    "gold": 318,
+    "n_cells": 499245
+   },
+   "time_g0": 2.402195930480957
+  },
+  {
+   "family": "BB50005",
+   "n_seqs": 3,
+   "n_pairs": 3,
+   "kind": "soft",
+   "msa_sp_g0": 1.0,
+   "msa_tc_g0": 1.0,
+   "micro_hard_g0": {
+    "e_tp": 12.0,
+    "total_mass": 1990.0,
+    "gold": 12,
+    "n_cells": 1402124
+   },
+   "time_g0": 3.5816152095794678
+  },
+  {
+   "family": "BB50006",
+   "n_seqs": 10,
+   "n_pairs": 45,
+   "kind": "soft",
+   "msa_sp_g0": 0.8842105263157894,
+   "msa_tc_g0": 0.7684210526315789,
+   "micro_hard_g0": {
+    "e_tp": 3780.0,
+    "total_mass": 17757.0,
+    "gold": 4275,
+    "n_cells": 14405320
+   },
+   "time_g0": 54.58561825752258
+  },
+  {
+   "family": "BB50007",
+   "n_seqs": 11,
+   "n_pairs": 55,
+   "kind": "soft",
+   "msa_sp_g0": 0.9755371900826446,
+   "msa_tc_g0": 0.9272727272727272,
+   "micro_hard_g0": {
+    "e_tp": 2951.0,
+    "total_mass": 10619.0,
+    "gold": 3025,
+    "n_cells": 2580307
+   },
+   "time_g0": 28.400712490081787
+  },
+  {
+   "family": "BB50008",
+   "n_seqs": 7,
+   "n_pairs": 21,
+   "kind": "soft",
+   "msa_sp_g0": 0.9366090385198665,
+   "msa_tc_g0": 0.7834394904458599,
+   "micro_hard_g0": {
+    "e_tp": 3088.0,
+    "total_mass": 4437.0,
+    "gold": 3297,
+    "n_cells": 1033025
+   },
+   "time_g0": 9.147634267807007
+  },
+  {
+   "family": "BB50012",
+   "n_seqs": 6,
+   "n_pairs": 15,
+   "kind": "soft",
+   "msa_sp_g0": 0.7980952380952381,
+   "msa_tc_g0": 0.6342857142857142,
+   "micro_hard_g0": {
+    "e_tp": 2095.0,
+    "total_mass": 4008.0,
+    "gold": 2625,
+    "n_cells": 1707226
+   },
+   "time_g0": 9.665959119796753
+  },
+  {
+   "family": "BB50013",
+   "n_seqs": 3,
+   "n_pairs": 3,
+   "kind": "soft",
+   "msa_sp_g0": 0.9555555555555556,
+   "msa_tc_g0": 0.9333333333333333,
+   "micro_hard_g0": {
+    "e_tp": 258.0,
+    "total_mass": 696.0,
+    "gold": 270,
+    "n_cells": 215959
+   },
+   "time_g0": 1.161271095275879
+  },
+  {
+   "family": "BB50014",
+   "n_seqs": 6,
+   "n_pairs": 15,
+   "kind": "soft",
+   "msa_sp_g0": 0.9576502732240437,
+   "msa_tc_g0": 0.8852459016393442,
+   "micro_hard_g0": {
+    "e_tp": 3505.0,
+    "total_mass": 6931.0,
+    "gold": 3660,
+    "n_cells": 4080546
+   },
+   "time_g0": 12.681267023086548
+  },
+  {
+   "family": "BB50015",
+   "n_seqs": 8,
+   "n_pairs": 28,
+   "kind": "soft",
+   "msa_sp_g0": 0.7195378151260504,
+   "msa_tc_g0": 0.4117647058823529,
+   "micro_hard_g0": {
+    "e_tp": 1370.0,
+    "total_mass": 6056.0,
+    "gold": 1904,
+    "n_cells": 2810333
+   },
+   "time_g0": 12.856389999389648
+  }
+ ]
+}

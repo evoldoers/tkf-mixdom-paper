@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# Editor backups
+*~
+.#*
+\#*\#
+
+# Local agent and editor metadata
+.claude/
+
+# Corpora are fetched, not committed
+data/pfam_full/
+data/pdb_cache/

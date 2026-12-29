@@ -1,0 +1,15 @@
+/home/yam/tkf-mixdom/python/.venv/lib/python3.12/site-packages/jax/_src/ops/scatter.py:104: FutureWarning: scatter inputs have incompatible types: cannot safely cast value from dtype=int64 to dtype=int32 with jax_numpy_dtype_promotion=standard. In future JAX releases this will result in an error.
+  warnings.warn(
+Q+prior at theta0 (EM final):      -786493.225
+Q+prior at EM's next iterate:      -786494.940
+Q+prior at numerical maximiser:    -786381.525   (L-BFGS: STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT, nit=5000)
+   replace block log_main_ins           in EM iterate by Q-max value: Q+prior = -786494.940  (max|diff| = 8.91e-07)
+   replace block log_main_del           in EM iterate by Q-max value: Q+prior = -786494.940  (max|diff| = 3.53e-07)
+   replace block log_dom_ins            in EM iterate by Q-max value: Q+prior = -786494.940  (max|diff| = 1.05e-06)
+   replace block log_dom_del            in EM iterate by Q-max value: Q+prior = -786494.940  (max|diff| = 1.03e-06)
+   replace block log_dom_weights        in EM iterate by Q-max value: Q+prior = -786494.940  (max|diff| = 0.000764)
+   replace block log_frag_weights       in EM iterate by Q-max value: Q+prior = -786494.940  (max|diff| = 0)
+   replace block logit_ext_rates        in EM iterate by Q-max value: Q+prior = -786494.940  (max|diff| = 1.57e-06)
+   replace block log_dom_S_upper        in EM iterate by Q-max value: Q+prior = -786384.750  (max|diff| = 0.406)
+   replace block log_dom_pi_logits      in EM iterate by Q-max value: Q+prior = -786496.738  (max|diff| = 0.0157)
+true MAP objective: theta0 -571184.4 | EM next iterate -571185.8 | Q-maximiser -571005.0

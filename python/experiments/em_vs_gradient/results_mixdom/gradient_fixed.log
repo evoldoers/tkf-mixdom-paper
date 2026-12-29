@@ -1,0 +1,24 @@
+1000 pairs, 17 states
+/home/yam/tkf-mixdom/python/.venv/lib/python3.12/site-packages/jax/_src/ops/scatter.py:104: FutureWarning: scatter inputs have incompatible types: cannot safely cast value from dtype=int64 to dtype=int32 with jax_numpy_dtype_promotion=standard. In future JAX releases this will result in an error.
+  warnings.warn(
+[em_fixed] obs_LL=-570754.8 log_prior=-47.8 MAP=-570802.5 | |grad| indel=34.1 subst=5.62 | d/dlog_main_ins: FD=-2.559 Fisher=-2.543
+    log_dom_S_upper              norm=4.61 max|g|=2.63 (n=570)
+    log_dom_del                  norm=22.9 max|g|=21.5 (n=3)
+    log_dom_ins                  norm=22.7 max|g|=21.6 (n=3)
+    log_dom_pi_logits            norm=3.21 max|g|=1.66 (n=60)
+    log_dom_weights              norm=4.62 max|g|=3.76 (n=3)
+    log_frag_weights             norm=0 max|g|=0 (n=3)
+    log_main_del                 norm=2.67 max|g|=2.67 (n=1)
+    log_main_ins                 norm=2.54 max|g|=2.54 (n=1)
+    logit_ext_rates              norm=9.57 max|g|=9.47 (n=3)
+[adam2000] obs_LL=-574302.3 log_prior=-37.4 MAP=-574339.7 | |grad| indel=1.45e+03 subst=115 | d/dlog_main_ins: FD=-277 Fisher=-277
+    log_dom_S_upper              norm=36.3 max|g|=10.5 (n=570)
+    log_dom_del                  norm=688 max|g|=525 (n=3)
+    log_dom_ins                  norm=1.01e+03 max|g|=735 (n=3)
+    log_dom_pi_logits            norm=109 max|g|=43.3 (n=60)
+    log_dom_weights              norm=337 max|g|=245 (n=3)
+    log_frag_weights             norm=0 max|g|=0 (n=3)
+    log_main_del                 norm=267 max|g|=267 (n=1)
+    log_main_ins                 norm=277 max|g|=277 (n=1)
+    logit_ext_rates              norm=591 max|g|=532 (n=3)
+saved experiments/em_vs_gradient/results_mixdom/gradient_at_points_fixed.json

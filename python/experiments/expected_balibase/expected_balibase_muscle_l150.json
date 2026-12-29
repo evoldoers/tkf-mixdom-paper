@@ -1,0 +1,2757 @@
+{
+  "method_name": "muscle",
+  "method_type": "muscle",
+  "config": {
+    "method": "muscle",
+    "params_file": null,
+    "method_name": "muscle",
+    "cache_params_key": "muscle"
+  },
+  "balibase_dir": "/home/yam/bio-datasets/data/balibase/bali3pdbm",
+  "fsa_mode": "auto",
+  "fsa_sps": false,
+  "n_families": 22,
+  "per_family": [
+    {
+      "family": "BB11001",
+      "n_seqs": 4,
+      "n_pairs": 6,
+      "time_posteriors": 0.0799105167388916,
+      "micro_post": null,
+      "micro_hard": {
+        "e_tp": 174.0,
+        "total_mass": 486.0,
+        "gold": 174,
+        "n_cells": 44617
+      },
+      "micro_opt": null,
+      "micro_fsa_sps": null,
+      "per_pair_post": null,
+      "per_pair_hard": [
+        {
+          "e_tp": 29.0,
+          "total_mass": 83.0,
+          "gold": 29,
+          "n_cells": 7826,
+          "pair": [
+            0,
+            1
+          ],
+          "name_i": "2lef_A",
+          "name_j": "1k99_A"
+        },
+        {
+          "e_tp": 29.0,
+          "total_mass": 83.0,
+          "gold": 29,
+          "n_cells": 7310,
+          "pair": [
+            0,
+            2
+          ],
+          "name_i": "2lef_A",
+          "name_j": "1j46_A"
+        },
+        {
+          "e_tp": 29.0,
+          "total_mass": 76.0,
+          "gold": 29,
+          "n_cells": 7138,
+          "pair": [
+            0,
+            3
+          ],
+          "name_i": "2lef_A",
+          "name_j": "1aab_"
+        },
+        {
+          "e_tp": 29.0,
+          "total_mass": 85.0,
+          "gold": 29,
+          "n_cells": 7735,
+          "pair": [
+            1,
+            2
+          ],
+          "name_i": "1k99_A",
+          "name_j": "1j46_A"
+        },
+        {
+          "e_tp": 29.0,
+          "total_mass": 81.0,
+          "gold": 29,
+          "n_cells": 7553,
+          "pair": [
+            1,
+            3
+          ],
+          "name_i": "1k99_A",
+          "name_j": "1aab_"
+        },
+        {
+          "e_tp": 29.0,
+          "total_mass": 78.0,
+          "gold": 29,
+          "n_cells": 7055,
+          "pair": [
+            2,
+            3
+          ],
+          "name_i": "1j46_A",
+          "name_j": "1aab_"
+        }
+      ],
+      "per_pair_opt": null,
+      "per_pair_fsa_sps": null,
+      "msa_sp_g1": 1.0,
+      "msa_tc_g1": 1.0
+    },
+    {
+      "family": "BB11013",
+      "n_seqs": 5,
+      "n_pairs": 10,
+      "time_posteriors": 0.07121014595031738,
+      "micro_post": null,
+      "micro_hard": {
+        "e_tp": 12.0,
+        "total_mass": 546.0,
+        "gold": 130,
+        "n_cells": 50443
+      },
+      "micro_opt": null,
+      "micro_fsa_sps": null,
+      "per_pair_post": null,
+      "per_pair_hard": [
+        {
+          "e_tp": 0.0,
+          "total_mass": 65.0,
+          "gold": 13,
+          "n_cells": 7474,
+          "pair": [
+            0,
+            1
+          ],
+          "name_i": "1jhg_A",
+          "name_j": "1hst_A"
+        },
+        {
+          "e_tp": 0.0,
+          "total_mass": 77.0,
+          "gold": 13,
+          "n_cells": 7878,
+          "pair": [
+            0,
+            2
+          ],
+          "name_i": "1jhg_A",
+          "name_j": "1aoy_"
+        },
+        {
+          "e_tp": 0.0,
+          "total_mass": 50.0,
+          "gold": 13,
+          "n_cells": 5151,
+          "pair": [
+            0,
+            3
+          ],
+          "name_i": "1jhg_A",
+          "name_j": "1tc3_C"
+        },
+        {
+          "e_tp": 0.0,
+          "total_mass": 54.0,
+          "gold": 13,
+          "n_cells": 5454,
+          "pair": [
+            0,
+            4
+          ],
+          "name_i": "1jhg_A",
+          "name_j": "1idy_"
+        },
+        {
+          "e_tp": 0.0,
+          "total_mass": 65.0,
+          "gold": 13,
+          "n_cells": 5772,
+          "pair": [
+            1,
+            2
+          ],
+          "name_i": "1hst_A",
+          "name_j": "1aoy_"
+        },
+        {
+          "e_tp": 0.0,
+          "total_mass": 43.0,
+          "gold": 13,
+          "n_cells": 3774,
+          "pair": [
+            1,
+            3
+          ],
+          "name_i": "1hst_A",
+          "name_j": "1tc3_C"
+        },
+        {
+          "e_tp": 0.0,
+          "total_mass": 44.0,
+          "gold": 13,
+          "n_cells": 3996,
+          "pair": [
+            1,
+            4
+          ],
+          "name_i": "1hst_A",
+          "name_j": "1idy_"
+        },
+        {
+          "e_tp": 4.0,
+          "total_mass": 51.0,
+          "gold": 13,
+          "n_cells": 3978,
+          "pair": [
+            2,
+            3
+          ],
+          "name_i": "1aoy_",
+          "name_j": "1tc3_C"
+        },
+        {
+          "e_tp": 0.0,
+          "total_mass": 51.0,
+          "gold": 13,
+          "n_cells": 4212,
+          "pair": [
+            2,
+            4
+          ],
+          "name_i": "1aoy_",
+          "name_j": "1idy_"
+        },
+        {
+          "e_tp": 8.0,
+          "total_mass": 46.0,
+          "gold": 13,
+          "n_cells": 2754,
+          "pair": [
+            3,
+            4
+          ],
+          "name_i": "1tc3_C",
+          "name_j": "1idy_"
+        }
+      ],
+      "per_pair_opt": null,
+      "per_pair_fsa_sps": null,
+      "msa_sp_g1": 0.09230769230769231,
+      "msa_tc_g1": 0.0
+    },
+    {
+      "family": "BB11021",
+      "n_seqs": 3,
+      "n_pairs": 3,
+      "time_posteriors": 0.07367491722106934,
+      "micro_post": null,
+      "micro_hard": {
+        "e_tp": 95.0,
+        "total_mass": 282.0,
+        "gold": 129,
+        "n_cells": 43821
+      },
+      "micro_opt": null,
+      "micro_fsa_sps": null,
+      "per_pair_post": null,
+      "per_pair_hard": [
+        {
+          "e_tp": 30.0,
+          "total_mass": 102.0,
+          "gold": 43,
+          "n_cells": 14178,
+          "pair": [
+            0,
+            1
+          ],
+          "name_i": "1ov8_A",
+          "name_j": "1kdi_"
+        },
+        {
+          "e_tp": 31.0,
+          "total_mass": 94.0,
+          "gold": 43,
+          "n_cells": 17097,
+          "pair": [
+            0,
+            2
+          ],
+          "name_i": "1ov8_A",
+          "name_j": "1pmy_"
+        },
+        {
+          "e_tp": 34.0,
+          "total_mass": 86.0,
+          "gold": 43,
+          "n_cells": 12546,
+          "pair": [
+            1,
+            2
+          ],
+          "name_i": "1kdi_",
+          "name_j": "1pmy_"
+        }
+      ],
+      "per_pair_opt": null,
+      "per_pair_fsa_sps": null,
+      "msa_sp_g1": 0.7364341085271318,
+      "msa_tc_g1": 0.6976744186046512
+    },
+    {
+      "family": "BB11029",
+      "n_seqs": 3,
+      "n_pairs": 3,
+      "time_posteriors": 0.07181000709533691,
+      "micro_post": null,
+      "micro_hard": {
+        "e_tp": 51.0,
+        "total_mass": 224.0,
+        "gold": 75,
+        "n_cells": 30179
+      },
+      "micro_opt": null,
+      "micro_fsa_sps": null,
+      "per_pair_post": null,
+      "per_pair_hard": [
+        {
+          "e_tp": 17.0,
+          "total_mass": 79.0,
+          "gold": 25,
+          "n_cells": 11954,
+          "pair": [
+            0,
+            1
+          ],
+          "name_i": "1h31_B",
+          "name_j": "1cno_A"
+        },
+        {
+          "e_tp": 17.0,
+          "total_mass": 75.0,
+          "gold": 25,
+          "n_cells": 11259,
+          "pair": [
+            0,
+            2
+          ],
+          "name_i": "1h31_B",
+          "name_j": "1a56_"
+        },
+        {
+          "e_tp": 17.0,
+          "total_mass": 70.0,
+          "gold": 25,
+          "n_cells": 6966,
+          "pair": [
+            1,
+            2
+          ],
+          "name_i": "1cno_A",
+          "name_j": "1a56_"
+        }
+      ],
+      "per_pair_opt": null,
+      "per_pair_fsa_sps": null,
+      "msa_sp_g1": 0.68,
+      "msa_tc_g1": 0.68
+    },
+    {
+      "family": "BB11035",
+      "n_seqs": 4,
+      "n_pairs": 6,
+      "time_posteriors": 0.0727241039276123,
+      "micro_post": null,
+      "micro_hard": {
+        "e_tp": 115.0,
+        "total_mass": 425.0,
+        "gold": 186,
+        "n_cells": 51024
+      },
+      "micro_opt": null,
+      "micro_fsa_sps": null,
+      "per_pair_post": null,
+      "per_pair_hard": [
+        {
+          "e_tp": 12.0,
+          "total_mass": 72.0,
+          "gold": 31,
+          "n_cells": 10981,
+          "pair": [
+            0,
+            1
+          ],
+          "name_i": "1dvh_",
+          "name_j": "1h31_B"
+        },
+        {
+          "e_tp": 25.0,
+          "total_mass": 65.0,
+          "gold": 31,
+          "n_cells": 5609,
+          "pair": [
+            0,
+            2
+          ],
+          "name_i": "1dvh_",
+          "name_j": "1b7v_A"
+        },
+        {
+          "e_tp": 29.0,
+          "total_mass": 78.0,
+          "gold": 31,
+          "n_cells": 6715,
+          "pair": [
+            0,
+            3
+          ],
+          "name_i": "1dvh_",
+          "name_j": "1cno_A"
+        },
+        {
+          "e_tp": 12.0,
+          "total_mass": 67.0,
+          "gold": 31,
+          "n_cells": 9869,
+          "pair": [
+            1,
+            2
+          ],
+          "name_i": "1h31_B",
+          "name_j": "1b7v_A"
+        },
+        {
+          "e_tp": 13.0,
+          "total_mass": 77.0,
+          "gold": 31,
+          "n_cells": 11815,
+          "pair": [
+            1,
+            3
+          ],
+          "name_i": "1h31_B",
+          "name_j": "1cno_A"
+        },
+        {
+          "e_tp": 24.0,
+          "total_mass": 66.0,
+          "gold": 31,
+          "n_cells": 6035,
+          "pair": [
+            2,
+            3
+          ],
+          "name_i": "1b7v_A",
+          "name_j": "1cno_A"
+        }
+      ],
+      "per_pair_opt": null,
+      "per_pair_fsa_sps": null,
+      "msa_sp_g1": 0.6182795698924731,
+      "msa_tc_g1": 0.3870967741935484
+    },
+    {
+      "family": "BB12014",
+      "n_seqs": 6,
+      "n_pairs": 15,
+      "time_posteriors": 0.06906390190124512,
+      "micro_post": null,
+      "micro_hard": {
+        "e_tp": 550.0,
+        "total_mass": 875.0,
+        "gold": 555,
+        "n_cells": 65113
+      },
+      "micro_opt": null,
+      "micro_fsa_sps": null,
+      "per_pair_post": null,
+      "per_pair_hard": [
+        {
+          "e_tp": 37.0,
+          "total_mass": 49.0,
+          "gold": 37,
+          "n_cells": 3332,
+          "pair": [
+            0,
+            1
+          ],
+          "name_i": "1akh_A",
+          "name_j": "1ftt_"
+        },
+        {
+          "e_tp": 36.0,
+          "total_mass": 49.0,
+          "gold": 37,
+          "n_cells": 3822,
+          "pair": [
+            0,
+            2
+          ],
+          "name_i": "1akh_A",
+          "name_j": "1mnm_C"
+        },
+        {
+          "e_tp": 37.0,
+          "total_mass": 49.0,
+          "gold": 37,
+          "n_cells": 3430,
+          "pair": [
+            0,
+            3
+          ],
+          "name_i": "1akh_A",
+          "name_j": "1ftz_"
+        },
+        {
+          "e_tp": 37.0,
+          "total_mass": 49.0,
+          "gold": 37,
+          "n_cells": 3234,
+          "pair": [
+            0,
+            4
+          ],
+          "name_i": "1akh_A",
+          "name_j": "1bw5_"
+        },
+        {
+          "e_tp": 37.0,
+          "total_mass": 49.0,
+          "gold": 37,
+          "n_cells": 3185,
+          "pair": [
+            0,
+            5
+          ],
+          "name_i": "1akh_A",
+          "name_j": "1fjl_A"
+        },
+        {
+          "e_tp": 36.0,
+          "total_mass": 59.0,
+          "gold": 37,
+          "n_cells": 5304,
+          "pair": [
+            1,
+            2
+          ],
+          "name_i": "1ftt_",
+          "name_j": "1mnm_C"
+        },
+        {
+          "e_tp": 37.0,
+          "total_mass": 68.0,
+          "gold": 37,
+          "n_cells": 4760,
+          "pair": [
+            1,
+            3
+          ],
+          "name_i": "1ftt_",
+          "name_j": "1ftz_"
+        },
+        {
+          "e_tp": 37.0,
+          "total_mass": 65.0,
+          "gold": 37,
+          "n_cells": 4488,
+          "pair": [
+            1,
+            4
+          ],
+          "name_i": "1ftt_",
+          "name_j": "1bw5_"
+        },
+        {
+          "e_tp": 37.0,
+          "total_mass": 65.0,
+          "gold": 37,
+          "n_cells": 4420,
+          "pair": [
+            1,
+            5
+          ],
+          "name_i": "1ftt_",
+          "name_j": "1fjl_A"
+        },
+        {
+          "e_tp": 36.0,
+          "total_mass": 59.0,
+          "gold": 37,
+          "n_cells": 5460,
+          "pair": [
+            2,
+            3
+          ],
+          "name_i": "1mnm_C",
+          "name_j": "1ftz_"
+        },
+        {
+          "e_tp": 36.0,
+          "total_mass": 59.0,
+          "gold": 37,
+          "n_cells": 5148,
+          "pair": [
+            2,
+            4
+          ],
+          "name_i": "1mnm_C",
+          "name_j": "1bw5_"
+        },
+        {
+          "e_tp": 36.0,
+          "total_mass": 59.0,
+          "gold": 37,
+          "n_cells": 5070,
+          "pair": [
+            2,
+            5
+          ],
+          "name_i": "1mnm_C",
+          "name_j": "1fjl_A"
+        },
+        {
+          "e_tp": 37.0,
+          "total_mass": 66.0,
+          "gold": 37,
+          "n_cells": 4620,
+          "pair": [
+            3,
+            4
+          ],
+          "name_i": "1ftz_",
+          "name_j": "1bw5_"
+        },
+        {
+          "e_tp": 37.0,
+          "total_mass": 65.0,
+          "gold": 37,
+          "n_cells": 4550,
+          "pair": [
+            3,
+            5
+          ],
+          "name_i": "1ftz_",
+          "name_j": "1fjl_A"
+        },
+        {
+          "e_tp": 37.0,
+          "total_mass": 65.0,
+          "gold": 37,
+          "n_cells": 4290,
+          "pair": [
+            4,
+            5
+          ],
+          "name_i": "1bw5_",
+          "name_j": "1fjl_A"
+        }
+      ],
+      "per_pair_opt": null,
+      "per_pair_fsa_sps": null,
+      "msa_sp_g1": 0.990990990990991,
+      "msa_tc_g1": 0.972972972972973
+    },
+    {
+      "family": "BB12021",
+      "n_seqs": 4,
+      "n_pairs": 6,
+      "time_posteriors": 0.06641745567321777,
+      "micro_post": null,
+      "micro_hard": {
+        "e_tp": 274.0,
+        "total_mass": 420.0,
+        "gold": 306,
+        "n_cells": 34136
+      },
+      "micro_opt": null,
+      "micro_fsa_sps": null,
+      "per_pair_post": null,
+      "per_pair_hard": [
+        {
+          "e_tp": 48.0,
+          "total_mass": 75.0,
+          "gold": 51,
+          "n_cells": 6375,
+          "pair": [
+            0,
+            1
+          ],
+          "name_i": "1hlq_A",
+          "name_j": "1hip_"
+        },
+        {
+          "e_tp": 45.0,
+          "total_mass": 68.0,
+          "gold": 51,
+          "n_cells": 5325,
+          "pair": [
+            0,
+            2
+          ],
+          "name_i": "1hlq_A",
+          "name_j": "2hip_A"
+        },
+        {
+          "e_tp": 47.0,
+          "total_mass": 70.0,
+          "gold": 51,
+          "n_cells": 5325,
+          "pair": [
+            0,
+            3
+          ],
+          "name_i": "1hlq_A",
+          "name_j": "1hpi_"
+        },
+        {
+          "e_tp": 43.0,
+          "total_mass": 69.0,
+          "gold": 51,
+          "n_cells": 6035,
+          "pair": [
+            1,
+            2
+          ],
+          "name_i": "1hip_",
+          "name_j": "2hip_A"
+        },
+        {
+          "e_tp": 47.0,
+          "total_mass": 71.0,
+          "gold": 51,
+          "n_cells": 6035,
+          "pair": [
+            1,
+            3
+          ],
+          "name_i": "1hip_",
+          "name_j": "1hpi_"
+        },
+        {
+          "e_tp": 44.0,
+          "total_mass": 67.0,
+          "gold": 51,
+          "n_cells": 5041,
+          "pair": [
+            2,
+            3
+          ],
+          "name_i": "2hip_A",
+          "name_j": "1hpi_"
+        }
+      ],
+      "per_pair_opt": null,
+      "per_pair_fsa_sps": null,
+      "msa_sp_g1": 0.8954248366013072,
+      "msa_tc_g1": 0.8431372549019608
+    },
+    {
+      "family": "BB12032",
+      "n_seqs": 5,
+      "n_pairs": 10,
+      "time_posteriors": 0.07093024253845215,
+      "micro_post": null,
+      "micro_hard": {
+        "e_tp": 168.0,
+        "total_mass": 575.0,
+        "gold": 180,
+        "n_cells": 37931
+      },
+      "micro_opt": null,
+      "micro_fsa_sps": null,
+      "per_pair_post": null,
+      "per_pair_hard": [
+        {
+          "e_tp": 16.0,
+          "total_mass": 55.0,
+          "gold": 18,
+          "n_cells": 3540,
+          "pair": [
+            0,
+            1
+          ],
+          "name_i": "1drs_",
+          "name_j": "1cb9_A"
+        },
+        {
+          "e_tp": 18.0,
+          "total_mass": 57.0,
+          "gold": 18,
+          "n_cells": 3599,
+          "pair": [
+            0,
+            2
+          ],
+          "name_i": "1drs_",
+          "name_j": "1fas_"
+        },
+        {
+          "e_tp": 16.0,
+          "total_mass": 56.0,
+          "gold": 18,
+          "n_cells": 3894,
+          "pair": [
+            0,
+            3
+          ],
+          "name_i": "1drs_",
+          "name_j": "1kba_A"
+        },
+        {
+          "e_tp": 18.0,
+          "total_mass": 57.0,
+          "gold": 18,
+          "n_cells": 3658,
+          "pair": [
+            0,
+            4
+          ],
+          "name_i": "1drs_",
+          "name_j": "1cod_"
+        },
+        {
+          "e_tp": 16.0,
+          "total_mass": 56.0,
+          "gold": 18,
+          "n_cells": 3660,
+          "pair": [
+            1,
+            2
+          ],
+          "name_i": "1cb9_A",
+          "name_j": "1fas_"
+        },
+        {
+          "e_tp": 18.0,
+          "total_mass": 60.0,
+          "gold": 18,
+          "n_cells": 3960,
+          "pair": [
+            1,
+            3
+          ],
+          "name_i": "1cb9_A",
+          "name_j": "1kba_A"
+        },
+        {
+          "e_tp": 16.0,
+          "total_mass": 58.0,
+          "gold": 18,
+          "n_cells": 3720,
+          "pair": [
+            1,
+            4
+          ],
+          "name_i": "1cb9_A",
+          "name_j": "1cod_"
+        },
+        {
+          "e_tp": 16.0,
+          "total_mass": 57.0,
+          "gold": 18,
+          "n_cells": 4026,
+          "pair": [
+            2,
+            3
+          ],
+          "name_i": "1fas_",
+          "name_j": "1kba_A"
+        },
+        {
+          "e_tp": 18.0,
+          "total_mass": 60.0,
+          "gold": 18,
+          "n_cells": 3782,
+          "pair": [
+            2,
+            4
+          ],
+          "name_i": "1fas_",
+          "name_j": "1cod_"
+        },
+        {
+          "e_tp": 16.0,
+          "total_mass": 59.0,
+          "gold": 18,
+          "n_cells": 4092,
+          "pair": [
+            3,
+            4
+          ],
+          "name_i": "1kba_A",
+          "name_j": "1cod_"
+        }
+      ],
+      "per_pair_opt": null,
+      "per_pair_fsa_sps": null,
+      "msa_sp_g1": 0.9333333333333333,
+      "msa_tc_g1": 0.8888888888888888
+    },
+    {
+      "family": "BB12041",
+      "n_seqs": 3,
+      "n_pairs": 3,
+      "time_posteriors": 0.0716409683227539,
+      "micro_post": null,
+      "micro_hard": {
+        "e_tp": 172.0,
+        "total_mass": 313.0,
+        "gold": 198,
+        "n_cells": 35857
+      },
+      "micro_opt": null,
+      "micro_fsa_sps": null,
+      "per_pair_post": null,
+      "per_pair_hard": [
+        {
+          "e_tp": 53.0,
+          "total_mass": 102.0,
+          "gold": 66,
+          "n_cells": 11877,
+          "pair": [
+            0,
+            1
+          ],
+          "name_i": "1gyo_A",
+          "name_j": "1wad_"
+        },
+        {
+          "e_tp": 65.0,
+          "total_mass": 106.0,
+          "gold": 66,
+          "n_cells": 11770,
+          "pair": [
+            0,
+            2
+          ],
+          "name_i": "1gyo_A",
+          "name_j": "1czj_"
+        },
+        {
+          "e_tp": 54.0,
+          "total_mass": 105.0,
+          "gold": 66,
+          "n_cells": 12210,
+          "pair": [
+            1,
+            2
+          ],
+          "name_i": "1wad_",
+          "name_j": "1czj_"
+        }
+      ],
+      "per_pair_opt": null,
+      "per_pair_fsa_sps": null,
+      "msa_sp_g1": 0.8686868686868687,
+      "msa_tc_g1": 0.803030303030303
+    },
+    {
+      "family": "BB20001",
+      "n_seqs": 3,
+      "n_pairs": 3,
+      "time_posteriors": 0.06971502304077148,
+      "micro_post": null,
+      "micro_hard": {
+        "e_tp": 115.0,
+        "total_mass": 218.0,
+        "gold": 117,
+        "n_cells": 19644
+      },
+      "micro_opt": null,
+      "micro_fsa_sps": null,
+      "per_pair_post": null,
+      "per_pair_hard": [
+        {
+          "e_tp": 39.0,
+          "total_mass": 71.0,
+          "gold": 39,
+          "n_cells": 6364,
+          "pair": [
+            0,
+            1
+          ],
+          "name_i": "2lef_A",
+          "name_j": "1e7j_A"
+        },
+        {
+          "e_tp": 38.0,
+          "total_mass": 73.0,
+          "gold": 39,
+          "n_cells": 7138,
+          "pair": [
+            0,
+            2
+          ],
+          "name_i": "2lef_A",
+          "name_j": "1aab_"
+        },
+        {
+          "e_tp": 38.0,
+          "total_mass": 74.0,
+          "gold": 39,
+          "n_cells": 6142,
+          "pair": [
+            1,
+            2
+          ],
+          "name_i": "1e7j_A",
+          "name_j": "1aab_"
+        }
+      ],
+      "per_pair_opt": null,
+      "per_pair_fsa_sps": null,
+      "msa_sp_g1": 0.9829059829059829,
+      "msa_tc_g1": 0.9743589743589743
+    },
+    {
+      "family": "BB20008",
+      "n_seqs": 8,
+      "n_pairs": 28,
+      "time_posteriors": 0.0892021656036377,
+      "micro_post": null,
+      "micro_hard": {
+        "e_tp": 778.0,
+        "total_mass": 2671.0,
+        "gold": 812,
+        "n_cells": 307178
+      },
+      "micro_opt": null,
+      "micro_fsa_sps": null,
+      "per_pair_post": null,
+      "per_pair_hard": [
+        {
+          "e_tp": 29.0,
+          "total_mass": 96.0,
+          "gold": 29,
+          "n_cells": 11232,
+          "pair": [
+            0,
+            1
+          ],
+          "name_i": "1lui_A",
+          "name_j": "2pna_"
+        },
+        {
+          "e_tp": 27.0,
+          "total_mass": 98.0,
+          "gold": 29,
+          "n_cells": 11340,
+          "pair": [
+            0,
+            2
+          ],
+          "name_i": "1lui_A",
+          "name_j": "2pld_A"
+        },
+        {
+          "e_tp": 29.0,
+          "total_mass": 99.0,
+          "gold": 29,
+          "n_cells": 11772,
+          "pair": [
+            0,
+            3
+          ],
+          "name_i": "1lui_A",
+          "name_j": "1ab2_"
+        },
+        {
+          "e_tp": 27.0,
+          "total_mass": 93.0,
+          "gold": 29,
+          "n_cells": 11772,
+          "pair": [
+            0,
+            4
+          ],
+          "name_i": "1lui_A",
+          "name_j": "1ju5_A"
+        },
+        {
+          "e_tp": 27.0,
+          "total_mass": 97.0,
+          "gold": 29,
+          "n_cells": 10584,
+          "pair": [
+            0,
+            5
+          ],
+          "name_i": "1lui_A",
+          "name_j": "1bm2_A"
+        },
+        {
+          "e_tp": 29.0,
+          "total_mass": 94.0,
+          "gold": 29,
+          "n_cells": 10908,
+          "pair": [
+            0,
+            6
+          ],
+          "name_i": "1lui_A",
+          "name_j": "1aya_A"
+        },
+        {
+          "e_tp": 28.0,
+          "total_mass": 98.0,
+          "gold": 29,
+          "n_cells": 11232,
+          "pair": [
+            0,
+            7
+          ],
+          "name_i": "1lui_A",
+          "name_j": "1d4t_A"
+        },
+        {
+          "e_tp": 27.0,
+          "total_mass": 95.0,
+          "gold": 29,
+          "n_cells": 10920,
+          "pair": [
+            1,
+            2
+          ],
+          "name_i": "2pna_",
+          "name_j": "2pld_A"
+        },
+        {
+          "e_tp": 29.0,
+          "total_mass": 98.0,
+          "gold": 29,
+          "n_cells": 11336,
+          "pair": [
+            1,
+            3
+          ],
+          "name_i": "2pna_",
+          "name_j": "1ab2_"
+        },
+        {
+          "e_tp": 27.0,
+          "total_mass": 91.0,
+          "gold": 29,
+          "n_cells": 11336,
+          "pair": [
+            1,
+            4
+          ],
+          "name_i": "2pna_",
+          "name_j": "1ju5_A"
+        },
+        {
+          "e_tp": 27.0,
+          "total_mass": 96.0,
+          "gold": 29,
+          "n_cells": 10192,
+          "pair": [
+            1,
+            5
+          ],
+          "name_i": "2pna_",
+          "name_j": "1bm2_A"
+        },
+        {
+          "e_tp": 29.0,
+          "total_mass": 98.0,
+          "gold": 29,
+          "n_cells": 10504,
+          "pair": [
+            1,
+            6
+          ],
+          "name_i": "2pna_",
+          "name_j": "1aya_A"
+        },
+        {
+          "e_tp": 28.0,
+          "total_mass": 97.0,
+          "gold": 29,
+          "n_cells": 10816,
+          "pair": [
+            1,
+            7
+          ],
+          "name_i": "2pna_",
+          "name_j": "1d4t_A"
+        },
+        {
+          "e_tp": 27.0,
+          "total_mass": 104.0,
+          "gold": 29,
+          "n_cells": 11445,
+          "pair": [
+            2,
+            3
+          ],
+          "name_i": "2pld_A",
+          "name_j": "1ab2_"
+        },
+        {
+          "e_tp": 29.0,
+          "total_mass": 90.0,
+          "gold": 29,
+          "n_cells": 11445,
+          "pair": [
+            2,
+            4
+          ],
+          "name_i": "2pld_A",
+          "name_j": "1ju5_A"
+        },
+        {
+          "e_tp": 29.0,
+          "total_mass": 96.0,
+          "gold": 29,
+          "n_cells": 10290,
+          "pair": [
+            2,
+            5
+          ],
+          "name_i": "2pld_A",
+          "name_j": "1bm2_A"
+        },
+        {
+          "e_tp": 27.0,
+          "total_mass": 93.0,
+          "gold": 29,
+          "n_cells": 10605,
+          "pair": [
+            2,
+            6
+          ],
+          "name_i": "2pld_A",
+          "name_j": "1aya_A"
+        },
+        {
+          "e_tp": 27.0,
+          "total_mass": 96.0,
+          "gold": 29,
+          "n_cells": 10920,
+          "pair": [
+            2,
+            7
+          ],
+          "name_i": "2pld_A",
+          "name_j": "1d4t_A"
+        },
+        {
+          "e_tp": 27.0,
+          "total_mass": 92.0,
+          "gold": 29,
+          "n_cells": 11881,
+          "pair": [
+            3,
+            4
+          ],
+          "name_i": "1ab2_",
+          "name_j": "1ju5_A"
+        },
+        {
+          "e_tp": 27.0,
+          "total_mass": 97.0,
+          "gold": 29,
+          "n_cells": 10682,
+          "pair": [
+            3,
+            5
+          ],
+          "name_i": "1ab2_",
+          "name_j": "1bm2_A"
+        },
+        {
+          "e_tp": 29.0,
+          "total_mass": 94.0,
+          "gold": 29,
+          "n_cells": 11009,
+          "pair": [
+            3,
+            6
+          ],
+          "name_i": "1ab2_",
+          "name_j": "1aya_A"
+        },
+        {
+          "e_tp": 28.0,
+          "total_mass": 98.0,
+          "gold": 29,
+          "n_cells": 11336,
+          "pair": [
+            3,
+            7
+          ],
+          "name_i": "1ab2_",
+          "name_j": "1d4t_A"
+        },
+        {
+          "e_tp": 29.0,
+          "total_mass": 92.0,
+          "gold": 29,
+          "n_cells": 10682,
+          "pair": [
+            4,
+            5
+          ],
+          "name_i": "1ju5_A",
+          "name_j": "1bm2_A"
+        },
+        {
+          "e_tp": 27.0,
+          "total_mass": 90.0,
+          "gold": 29,
+          "n_cells": 11009,
+          "pair": [
+            4,
+            6
+          ],
+          "name_i": "1ju5_A",
+          "name_j": "1aya_A"
+        },
+        {
+          "e_tp": 27.0,
+          "total_mass": 92.0,
+          "gold": 29,
+          "n_cells": 11336,
+          "pair": [
+            4,
+            7
+          ],
+          "name_i": "1ju5_A",
+          "name_j": "1d4t_A"
+        },
+        {
+          "e_tp": 27.0,
+          "total_mass": 94.0,
+          "gold": 29,
+          "n_cells": 9898,
+          "pair": [
+            5,
+            6
+          ],
+          "name_i": "1bm2_A",
+          "name_j": "1aya_A"
+        },
+        {
+          "e_tp": 27.0,
+          "total_mass": 98.0,
+          "gold": 29,
+          "n_cells": 10192,
+          "pair": [
+            5,
+            7
+          ],
+          "name_i": "1bm2_A",
+          "name_j": "1d4t_A"
+        },
+        {
+          "e_tp": 28.0,
+          "total_mass": 95.0,
+          "gold": 29,
+          "n_cells": 10504,
+          "pair": [
+            6,
+            7
+          ],
+          "name_i": "1aya_A",
+          "name_j": "1d4t_A"
+        }
+      ],
+      "per_pair_opt": null,
+      "per_pair_fsa_sps": null,
+      "msa_sp_g1": 0.958128078817734,
+      "msa_tc_g1": 0.9310344827586207
+    },
+    {
+      "family": "BB20015",
+      "n_seqs": 4,
+      "n_pairs": 6,
+      "time_posteriors": 0.07538294792175293,
+      "micro_post": null,
+      "micro_hard": {
+        "e_tp": 5.0,
+        "total_mass": 361.0,
+        "gold": 66,
+        "n_cells": 34786
+      },
+      "micro_opt": null,
+      "micro_fsa_sps": null,
+      "per_pair_post": null,
+      "per_pair_hard": [
+        {
+          "e_tp": 0.0,
+          "total_mass": 65.0,
+          "gold": 11,
+          "n_cells": 7474,
+          "pair": [
+            0,
+            1
+          ],
+          "name_i": "1jhg_A",
+          "name_j": "1hst_A"
+        },
+        {
+          "e_tp": 0.0,
+          "total_mass": 77.0,
+          "gold": 11,
+          "n_cells": 7878,
+          "pair": [
+            0,
+            2
+          ],
+          "name_i": "1jhg_A",
+          "name_j": "1aoy_"
+        },
+        {
+          "e_tp": 0.0,
+          "total_mass": 54.0,
+          "gold": 11,
+          "n_cells": 5454,
+          "pair": [
+            0,
+            3
+          ],
+          "name_i": "1jhg_A",
+          "name_j": "1idy_"
+        },
+        {
+          "e_tp": 0.0,
+          "total_mass": 64.0,
+          "gold": 11,
+          "n_cells": 5772,
+          "pair": [
+            1,
+            2
+          ],
+          "name_i": "1hst_A",
+          "name_j": "1aoy_"
+        },
+        {
+          "e_tp": 0.0,
+          "total_mass": 50.0,
+          "gold": 11,
+          "n_cells": 3996,
+          "pair": [
+            1,
+            3
+          ],
+          "name_i": "1hst_A",
+          "name_j": "1idy_"
+        },
+        {
+          "e_tp": 5.0,
+          "total_mass": 51.0,
+          "gold": 11,
+          "n_cells": 4212,
+          "pair": [
+            2,
+            3
+          ],
+          "name_i": "1aoy_",
+          "name_j": "1idy_"
+        }
+      ],
+      "per_pair_opt": null,
+      "per_pair_fsa_sps": null,
+      "msa_sp_g1": 0.07575757575757576,
+      "msa_tc_g1": 0.0
+    },
+    {
+      "family": "BB20030",
+      "n_seqs": 4,
+      "n_pairs": 6,
+      "time_posteriors": 0.07482004165649414,
+      "micro_post": null,
+      "micro_hard": {
+        "e_tp": 32.0,
+        "total_mass": 448.0,
+        "gold": 72,
+        "n_cells": 45675
+      },
+      "micro_opt": null,
+      "micro_fsa_sps": null,
+      "per_pair_post": null,
+      "per_pair_hard": [
+        {
+          "e_tp": 5.0,
+          "total_mass": 76.0,
+          "gold": 12,
+          "n_cells": 5852,
+          "pair": [
+            0,
+            1
+          ],
+          "name_i": "1ubi_",
+          "name_j": "1gua_B"
+        },
+        {
+          "e_tp": 5.0,
+          "total_mass": 76.0,
+          "gold": 12,
+          "n_cells": 7828,
+          "pair": [
+            0,
+            2
+          ],
+          "name_i": "1ubi_",
+          "name_j": "1a5r_"
+        },
+        {
+          "e_tp": 12.0,
+          "total_mass": 73.0,
+          "gold": 12,
+          "n_cells": 7144,
+          "pair": [
+            0,
+            3
+          ],
+          "name_i": "1ubi_",
+          "name_j": "1awd_"
+        },
+        {
+          "e_tp": 0.0,
+          "total_mass": 77.0,
+          "gold": 12,
+          "n_cells": 7931,
+          "pair": [
+            1,
+            2
+          ],
+          "name_i": "1gua_B",
+          "name_j": "1a5r_"
+        },
+        {
+          "e_tp": 5.0,
+          "total_mass": 73.0,
+          "gold": 12,
+          "n_cells": 7238,
+          "pair": [
+            1,
+            3
+          ],
+          "name_i": "1gua_B",
+          "name_j": "1awd_"
+        },
+        {
+          "e_tp": 5.0,
+          "total_mass": 73.0,
+          "gold": 12,
+          "n_cells": 9682,
+          "pair": [
+            2,
+            3
+          ],
+          "name_i": "1a5r_",
+          "name_j": "1awd_"
+        }
+      ],
+      "per_pair_opt": null,
+      "per_pair_fsa_sps": null,
+      "msa_sp_g1": 0.4444444444444444,
+      "msa_tc_g1": 0.0
+    },
+    {
+      "family": "BB20033",
+      "n_seqs": 3,
+      "n_pairs": 3,
+      "time_posteriors": 0.06505870819091797,
+      "micro_post": null,
+      "micro_hard": {
+        "e_tp": 28.0,
+        "total_mass": 231.0,
+        "gold": 30,
+        "n_cells": 25670
+      },
+      "micro_opt": null,
+      "micro_fsa_sps": null,
+      "per_pair_post": null,
+      "per_pair_hard": [
+        {
+          "e_tp": 9.0,
+          "total_mass": 81.0,
+          "gold": 10,
+          "n_cells": 9632,
+          "pair": [
+            0,
+            1
+          ],
+          "name_i": "1cno_A",
+          "name_j": "3c2c_"
+        },
+        {
+          "e_tp": 9.0,
+          "total_mass": 69.0,
+          "gold": 10,
+          "n_cells": 6966,
+          "pair": [
+            0,
+            2
+          ],
+          "name_i": "1cno_A",
+          "name_j": "1a56_"
+        },
+        {
+          "e_tp": 10.0,
+          "total_mass": 81.0,
+          "gold": 10,
+          "n_cells": 9072,
+          "pair": [
+            1,
+            2
+          ],
+          "name_i": "3c2c_",
+          "name_j": "1a56_"
+        }
+      ],
+      "per_pair_opt": null,
+      "per_pair_fsa_sps": null,
+      "msa_sp_g1": 0.9333333333333333,
+      "msa_tc_g1": 0.9
+    },
+    {
+      "family": "BB20038",
+      "n_seqs": 3,
+      "n_pairs": 3,
+      "time_posteriors": 0.022768497467041016,
+      "micro_post": null,
+      "micro_hard": {
+        "e_tp": 27.0,
+        "total_mass": 241.0,
+        "gold": 48,
+        "n_cells": 32738
+      },
+      "micro_opt": null,
+      "micro_fsa_sps": null,
+      "per_pair_post": null,
+      "per_pair_hard": [
+        {
+          "e_tp": 6.0,
+          "total_mass": 72.0,
+          "gold": 16,
+          "n_cells": 10586,
+          "pair": [
+            0,
+            1
+          ],
+          "name_i": "155c_",
+          "name_j": "1dvh_"
+        },
+        {
+          "e_tp": 15.0,
+          "total_mass": 98.0,
+          "gold": 16,
+          "n_cells": 13936,
+          "pair": [
+            0,
+            2
+          ],
+          "name_i": "155c_",
+          "name_j": "1akk_"
+        },
+        {
+          "e_tp": 6.0,
+          "total_mass": 71.0,
+          "gold": 16,
+          "n_cells": 8216,
+          "pair": [
+            1,
+            2
+          ],
+          "name_i": "1dvh_",
+          "name_j": "1akk_"
+        }
+      ],
+      "per_pair_opt": null,
+      "per_pair_fsa_sps": null,
+      "msa_sp_g1": 0.5625,
+      "msa_tc_g1": 0.375
+    },
+    {
+      "family": "BB30015",
+      "n_seqs": 5,
+      "n_pairs": 10,
+      "time_posteriors": 0.048014163970947266,
+      "micro_post": null,
+      "micro_hard": {
+        "e_tp": 254.0,
+        "total_mass": 960.0,
+        "gold": 310,
+        "n_cells": 111152
+      },
+      "micro_opt": null,
+      "micro_fsa_sps": null,
+      "per_pair_post": null,
+      "per_pair_hard": [
+        {
+          "e_tp": 31.0,
+          "total_mass": 97.0,
+          "gold": 31,
+          "n_cells": 10185,
+          "pair": [
+            0,
+            1
+          ],
+          "name_i": "1baw_A",
+          "name_j": "1b3i_A"
+        },
+        {
+          "e_tp": 17.0,
+          "total_mass": 97.0,
+          "gold": 31,
+          "n_cells": 13545,
+          "pair": [
+            0,
+            2
+          ],
+          "name_i": "1baw_A",
+          "name_j": "1cuo_A"
+        },
+        {
+          "e_tp": 31.0,
+          "total_mass": 97.0,
+          "gold": 31,
+          "n_cells": 10395,
+          "pair": [
+            0,
+            3
+          ],
+          "name_i": "1baw_A",
+          "name_j": "1ag6_"
+        },
+        {
+          "e_tp": 31.0,
+          "total_mass": 98.0,
+          "gold": 31,
+          "n_cells": 10290,
+          "pair": [
+            0,
+            4
+          ],
+          "name_i": "1baw_A",
+          "name_j": "1j5c_A"
+        },
+        {
+          "e_tp": 17.0,
+          "total_mass": 94.0,
+          "gold": 31,
+          "n_cells": 12513,
+          "pair": [
+            1,
+            2
+          ],
+          "name_i": "1b3i_A",
+          "name_j": "1cuo_A"
+        },
+        {
+          "e_tp": 31.0,
+          "total_mass": 95.0,
+          "gold": 31,
+          "n_cells": 9603,
+          "pair": [
+            1,
+            3
+          ],
+          "name_i": "1b3i_A",
+          "name_j": "1ag6_"
+        },
+        {
+          "e_tp": 31.0,
+          "total_mass": 96.0,
+          "gold": 31,
+          "n_cells": 9506,
+          "pair": [
+            1,
+            4
+          ],
+          "name_i": "1b3i_A",
+          "name_j": "1j5c_A"
+        },
+        {
+          "e_tp": 17.0,
+          "total_mass": 94.0,
+          "gold": 31,
+          "n_cells": 12771,
+          "pair": [
+            2,
+            3
+          ],
+          "name_i": "1cuo_A",
+          "name_j": "1ag6_"
+        },
+        {
+          "e_tp": 17.0,
+          "total_mass": 96.0,
+          "gold": 31,
+          "n_cells": 12642,
+          "pair": [
+            2,
+            4
+          ],
+          "name_i": "1cuo_A",
+          "name_j": "1j5c_A"
+        },
+        {
+          "e_tp": 31.0,
+          "total_mass": 96.0,
+          "gold": 31,
+          "n_cells": 9702,
+          "pair": [
+            3,
+            4
+          ],
+          "name_i": "1ag6_",
+          "name_j": "1j5c_A"
+        }
+      ],
+      "per_pair_opt": null,
+      "per_pair_fsa_sps": null,
+      "msa_sp_g1": 0.8193548387096774,
+      "msa_tc_g1": 0.5483870967741935
+    },
+    {
+      "family": "BB30022",
+      "n_seqs": 3,
+      "n_pairs": 3,
+      "time_posteriors": 0.060262203216552734,
+      "micro_post": null,
+      "micro_hard": {
+        "e_tp": 28.0,
+        "total_mass": 231.0,
+        "gold": 30,
+        "n_cells": 25670
+      },
+      "micro_opt": null,
+      "micro_fsa_sps": null,
+      "per_pair_post": null,
+      "per_pair_hard": [
+        {
+          "e_tp": 9.0,
+          "total_mass": 81.0,
+          "gold": 10,
+          "n_cells": 9632,
+          "pair": [
+            0,
+            1
+          ],
+          "name_i": "1cno_A",
+          "name_j": "3c2c_"
+        },
+        {
+          "e_tp": 9.0,
+          "total_mass": 69.0,
+          "gold": 10,
+          "n_cells": 6966,
+          "pair": [
+            0,
+            2
+          ],
+          "name_i": "1cno_A",
+          "name_j": "1a56_"
+        },
+        {
+          "e_tp": 10.0,
+          "total_mass": 81.0,
+          "gold": 10,
+          "n_cells": 9072,
+          "pair": [
+            1,
+            2
+          ],
+          "name_i": "3c2c_",
+          "name_j": "1a56_"
+        }
+      ],
+      "per_pair_opt": null,
+      "per_pair_fsa_sps": null,
+      "msa_sp_g1": 0.9333333333333333,
+      "msa_tc_g1": 0.9
+    },
+    {
+      "family": "BB30025",
+      "n_seqs": 6,
+      "n_pairs": 15,
+      "time_posteriors": 0.05066204071044922,
+      "micro_post": null,
+      "micro_hard": {
+        "e_tp": 137.0,
+        "total_mass": 1308.0,
+        "gold": 240,
+        "n_cells": 167193
+      },
+      "micro_opt": null,
+      "micro_fsa_sps": null,
+      "per_pair_post": null,
+      "per_pair_hard": [
+        {
+          "e_tp": 10.0,
+          "total_mass": 80.0,
+          "gold": 16,
+          "n_cells": 11808,
+          "pair": [
+            0,
+            1
+          ],
+          "name_i": "1fov_A",
+          "name_j": "1kng_A"
+        },
+        {
+          "e_tp": 11.0,
+          "total_mass": 81.0,
+          "gold": 16,
+          "n_cells": 8200,
+          "pair": [
+            0,
+            2
+          ],
+          "name_i": "1fov_A",
+          "name_j": "1j0f_A"
+        },
+        {
+          "e_tp": 15.0,
+          "total_mass": 78.0,
+          "gold": 16,
+          "n_cells": 6970,
+          "pair": [
+            0,
+            3
+          ],
+          "name_i": "1fov_A",
+          "name_j": "1grx_"
+        },
+        {
+          "e_tp": 4.0,
+          "total_mass": 80.0,
+          "gold": 16,
+          "n_cells": 9840,
+          "pair": [
+            0,
+            4
+          ],
+          "name_i": "1fov_A",
+          "name_j": "1mek_"
+        },
+        {
+          "e_tp": 15.0,
+          "total_mass": 82.0,
+          "gold": 16,
+          "n_cells": 8610,
+          "pair": [
+            0,
+            5
+          ],
+          "name_i": "1fov_A",
+          "name_j": "1b4q_A"
+        },
+        {
+          "e_tp": 5.0,
+          "total_mass": 94.0,
+          "gold": 16,
+          "n_cells": 14400,
+          "pair": [
+            1,
+            2
+          ],
+          "name_i": "1kng_A",
+          "name_j": "1j0f_A"
+        },
+        {
+          "e_tp": 11.0,
+          "total_mass": 80.0,
+          "gold": 16,
+          "n_cells": 12240,
+          "pair": [
+            1,
+            3
+          ],
+          "name_i": "1kng_A",
+          "name_j": "1grx_"
+        },
+        {
+          "e_tp": 4.0,
+          "total_mass": 109.0,
+          "gold": 16,
+          "n_cells": 17280,
+          "pair": [
+            1,
+            4
+          ],
+          "name_i": "1kng_A",
+          "name_j": "1mek_"
+        },
+        {
+          "e_tp": 11.0,
+          "total_mass": 99.0,
+          "gold": 16,
+          "n_cells": 15120,
+          "pair": [
+            1,
+            5
+          ],
+          "name_i": "1kng_A",
+          "name_j": "1b4q_A"
+        },
+        {
+          "e_tp": 10.0,
+          "total_mass": 82.0,
+          "gold": 16,
+          "n_cells": 8500,
+          "pair": [
+            2,
+            3
+          ],
+          "name_i": "1j0f_A",
+          "name_j": "1grx_"
+        },
+        {
+          "e_tp": 7.0,
+          "total_mass": 91.0,
+          "gold": 16,
+          "n_cells": 12000,
+          "pair": [
+            2,
+            4
+          ],
+          "name_i": "1j0f_A",
+          "name_j": "1mek_"
+        },
+        {
+          "e_tp": 10.0,
+          "total_mass": 94.0,
+          "gold": 16,
+          "n_cells": 10500,
+          "pair": [
+            2,
+            5
+          ],
+          "name_i": "1j0f_A",
+          "name_j": "1b4q_A"
+        },
+        {
+          "e_tp": 4.0,
+          "total_mass": 79.0,
+          "gold": 16,
+          "n_cells": 10200,
+          "pair": [
+            3,
+            4
+          ],
+          "name_i": "1grx_",
+          "name_j": "1mek_"
+        },
+        {
+          "e_tp": 16.0,
+          "total_mass": 81.0,
+          "gold": 16,
+          "n_cells": 8925,
+          "pair": [
+            3,
+            5
+          ],
+          "name_i": "1grx_",
+          "name_j": "1b4q_A"
+        },
+        {
+          "e_tp": 4.0,
+          "total_mass": 98.0,
+          "gold": 16,
+          "n_cells": 12600,
+          "pair": [
+            4,
+            5
+          ],
+          "name_i": "1mek_",
+          "name_j": "1b4q_A"
+        }
+      ],
+      "per_pair_opt": null,
+      "per_pair_fsa_sps": null,
+      "msa_sp_g1": 0.5708333333333333,
+      "msa_tc_g1": 0.25
+    },
+    {
+      "family": "BB40018",
+      "n_seqs": 3,
+      "n_pairs": 3,
+      "time_posteriors": 0.0461883544921875,
+      "micro_post": null,
+      "micro_hard": {
+        "e_tp": 64.0,
+        "total_mass": 302.0,
+        "gold": 72,
+        "n_cells": 36137
+      },
+      "micro_opt": null,
+      "micro_fsa_sps": null,
+      "per_pair_post": null,
+      "per_pair_hard": [
+        {
+          "e_tp": 20.0,
+          "total_mass": 105.0,
+          "gold": 24,
+          "n_cells": 13268,
+          "pair": [
+            0,
+            1
+          ],
+          "name_i": "1bai_A",
+          "name_j": "1nso_A"
+        },
+        {
+          "e_tp": 24.0,
+          "total_mass": 98.0,
+          "gold": 24,
+          "n_cells": 12276,
+          "pair": [
+            0,
+            2
+          ],
+          "name_i": "1bai_A",
+          "name_j": "7upj_B"
+        },
+        {
+          "e_tp": 20.0,
+          "total_mass": 99.0,
+          "gold": 24,
+          "n_cells": 10593,
+          "pair": [
+            1,
+            2
+          ],
+          "name_i": "1nso_A",
+          "name_j": "7upj_B"
+        }
+      ],
+      "per_pair_opt": null,
+      "per_pair_fsa_sps": null,
+      "msa_sp_g1": 0.8888888888888888,
+      "msa_tc_g1": 0.8333333333333334
+    },
+    {
+      "family": "BB40029",
+      "n_seqs": 9,
+      "n_pairs": 36,
+      "time_posteriors": 0.08477187156677246,
+      "micro_post": null,
+      "micro_hard": {
+        "e_tp": 2012.0,
+        "total_mass": 3432.0,
+        "gold": 2088,
+        "n_cells": 413360
+      },
+      "micro_opt": null,
+      "micro_fsa_sps": null,
+      "per_pair_post": null,
+      "per_pair_hard": [
+        {
+          "e_tp": 56.0,
+          "total_mass": 90.0,
+          "gold": 58,
+          "n_cells": 12054,
+          "pair": [
+            0,
+            1
+          ],
+          "name_i": "1j5c_A",
+          "name_j": "1pmy_"
+        },
+        {
+          "e_tp": 58.0,
+          "total_mass": 96.0,
+          "gold": 58,
+          "n_cells": 9506,
+          "pair": [
+            0,
+            2
+          ],
+          "name_i": "1j5c_A",
+          "name_j": "1b3i_A"
+        },
+        {
+          "e_tp": 56.0,
+          "total_mass": 98.0,
+          "gold": 58,
+          "n_cells": 10290,
+          "pair": [
+            0,
+            3
+          ],
+          "name_i": "1j5c_A",
+          "name_j": "1baw_A"
+        },
+        {
+          "e_tp": 58.0,
+          "total_mass": 96.0,
+          "gold": 58,
+          "n_cells": 9702,
+          "pair": [
+            0,
+            4
+          ],
+          "name_i": "1j5c_A",
+          "name_j": "1ag6_"
+        },
+        {
+          "e_tp": 56.0,
+          "total_mass": 90.0,
+          "gold": 58,
+          "n_cells": 12054,
+          "pair": [
+            0,
+            5
+          ],
+          "name_i": "1j5c_A",
+          "name_j": "1adw_A"
+        },
+        {
+          "e_tp": 56.0,
+          "total_mass": 97.0,
+          "gold": 58,
+          "n_cells": 9604,
+          "pair": [
+            0,
+            6
+          ],
+          "name_i": "1j5c_A",
+          "name_j": "1iuz_"
+        },
+        {
+          "e_tp": 56.0,
+          "total_mass": 90.0,
+          "gold": 58,
+          "n_cells": 11760,
+          "pair": [
+            0,
+            7
+          ],
+          "name_i": "1j5c_A",
+          "name_j": "1paz_"
+        },
+        {
+          "e_tp": 56.0,
+          "total_mass": 96.0,
+          "gold": 58,
+          "n_cells": 9996,
+          "pair": [
+            0,
+            8
+          ],
+          "name_i": "1j5c_A",
+          "name_j": "1kdi_"
+        },
+        {
+          "e_tp": 56.0,
+          "total_mass": 89.0,
+          "gold": 58,
+          "n_cells": 11931,
+          "pair": [
+            1,
+            2
+          ],
+          "name_i": "1pmy_",
+          "name_j": "1b3i_A"
+        },
+        {
+          "e_tp": 56.0,
+          "total_mass": 92.0,
+          "gold": 58,
+          "n_cells": 12915,
+          "pair": [
+            1,
+            3
+          ],
+          "name_i": "1pmy_",
+          "name_j": "1baw_A"
+        },
+        {
+          "e_tp": 56.0,
+          "total_mass": 89.0,
+          "gold": 58,
+          "n_cells": 12177,
+          "pair": [
+            1,
+            4
+          ],
+          "name_i": "1pmy_",
+          "name_j": "1ag6_"
+        },
+        {
+          "e_tp": 58.0,
+          "total_mass": 123.0,
+          "gold": 58,
+          "n_cells": 15129,
+          "pair": [
+            1,
+            5
+          ],
+          "name_i": "1pmy_",
+          "name_j": "1adw_A"
+        },
+        {
+          "e_tp": 54.0,
+          "total_mass": 90.0,
+          "gold": 58,
+          "n_cells": 12054,
+          "pair": [
+            1,
+            6
+          ],
+          "name_i": "1pmy_",
+          "name_j": "1iuz_"
+        },
+        {
+          "e_tp": 58.0,
+          "total_mass": 120.0,
+          "gold": 58,
+          "n_cells": 14760,
+          "pair": [
+            1,
+            7
+          ],
+          "name_i": "1pmy_",
+          "name_j": "1paz_"
+        },
+        {
+          "e_tp": 54.0,
+          "total_mass": 89.0,
+          "gold": 58,
+          "n_cells": 12546,
+          "pair": [
+            1,
+            8
+          ],
+          "name_i": "1pmy_",
+          "name_j": "1kdi_"
+        },
+        {
+          "e_tp": 56.0,
+          "total_mass": 97.0,
+          "gold": 58,
+          "n_cells": 10185,
+          "pair": [
+            2,
+            3
+          ],
+          "name_i": "1b3i_A",
+          "name_j": "1baw_A"
+        },
+        {
+          "e_tp": 58.0,
+          "total_mass": 95.0,
+          "gold": 58,
+          "n_cells": 9603,
+          "pair": [
+            2,
+            4
+          ],
+          "name_i": "1b3i_A",
+          "name_j": "1ag6_"
+        },
+        {
+          "e_tp": 56.0,
+          "total_mass": 89.0,
+          "gold": 58,
+          "n_cells": 11931,
+          "pair": [
+            2,
+            5
+          ],
+          "name_i": "1b3i_A",
+          "name_j": "1adw_A"
+        },
+        {
+          "e_tp": 56.0,
+          "total_mass": 96.0,
+          "gold": 58,
+          "n_cells": 9506,
+          "pair": [
+            2,
+            6
+          ],
+          "name_i": "1b3i_A",
+          "name_j": "1iuz_"
+        },
+        {
+          "e_tp": 56.0,
+          "total_mass": 89.0,
+          "gold": 58,
+          "n_cells": 11640,
+          "pair": [
+            2,
+            7
+          ],
+          "name_i": "1b3i_A",
+          "name_j": "1paz_"
+        },
+        {
+          "e_tp": 56.0,
+          "total_mass": 95.0,
+          "gold": 58,
+          "n_cells": 9894,
+          "pair": [
+            2,
+            8
+          ],
+          "name_i": "1b3i_A",
+          "name_j": "1kdi_"
+        },
+        {
+          "e_tp": 56.0,
+          "total_mass": 99.0,
+          "gold": 58,
+          "n_cells": 10395,
+          "pair": [
+            3,
+            4
+          ],
+          "name_i": "1baw_A",
+          "name_j": "1ag6_"
+        },
+        {
+          "e_tp": 56.0,
+          "total_mass": 92.0,
+          "gold": 58,
+          "n_cells": 12915,
+          "pair": [
+            3,
+            5
+          ],
+          "name_i": "1baw_A",
+          "name_j": "1adw_A"
+        },
+        {
+          "e_tp": 54.0,
+          "total_mass": 98.0,
+          "gold": 58,
+          "n_cells": 10290,
+          "pair": [
+            3,
+            6
+          ],
+          "name_i": "1baw_A",
+          "name_j": "1iuz_"
+        },
+        {
+          "e_tp": 56.0,
+          "total_mass": 92.0,
+          "gold": 58,
+          "n_cells": 12600,
+          "pair": [
+            3,
+            7
+          ],
+          "name_i": "1baw_A",
+          "name_j": "1paz_"
+        },
+        {
+          "e_tp": 54.0,
+          "total_mass": 99.0,
+          "gold": 58,
+          "n_cells": 10710,
+          "pair": [
+            3,
+            8
+          ],
+          "name_i": "1baw_A",
+          "name_j": "1kdi_"
+        },
+        {
+          "e_tp": 56.0,
+          "total_mass": 89.0,
+          "gold": 58,
+          "n_cells": 12177,
+          "pair": [
+            4,
+            5
+          ],
+          "name_i": "1ag6_",
+          "name_j": "1adw_A"
+        },
+        {
+          "e_tp": 56.0,
+          "total_mass": 96.0,
+          "gold": 58,
+          "n_cells": 9702,
+          "pair": [
+            4,
+            6
+          ],
+          "name_i": "1ag6_",
+          "name_j": "1iuz_"
+        },
+        {
+          "e_tp": 56.0,
+          "total_mass": 89.0,
+          "gold": 58,
+          "n_cells": 11880,
+          "pair": [
+            4,
+            7
+          ],
+          "name_i": "1ag6_",
+          "name_j": "1paz_"
+        },
+        {
+          "e_tp": 56.0,
+          "total_mass": 97.0,
+          "gold": 58,
+          "n_cells": 10098,
+          "pair": [
+            4,
+            8
+          ],
+          "name_i": "1ag6_",
+          "name_j": "1kdi_"
+        },
+        {
+          "e_tp": 54.0,
+          "total_mass": 90.0,
+          "gold": 58,
+          "n_cells": 12054,
+          "pair": [
+            5,
+            6
+          ],
+          "name_i": "1adw_A",
+          "name_j": "1iuz_"
+        },
+        {
+          "e_tp": 58.0,
+          "total_mass": 120.0,
+          "gold": 58,
+          "n_cells": 14760,
+          "pair": [
+            5,
+            7
+          ],
+          "name_i": "1adw_A",
+          "name_j": "1paz_"
+        },
+        {
+          "e_tp": 54.0,
+          "total_mass": 89.0,
+          "gold": 58,
+          "n_cells": 12546,
+          "pair": [
+            5,
+            8
+          ],
+          "name_i": "1adw_A",
+          "name_j": "1kdi_"
+        },
+        {
+          "e_tp": 54.0,
+          "total_mass": 90.0,
+          "gold": 58,
+          "n_cells": 11760,
+          "pair": [
+            6,
+            7
+          ],
+          "name_i": "1iuz_",
+          "name_j": "1paz_"
+        },
+        {
+          "e_tp": 56.0,
+          "total_mass": 97.0,
+          "gold": 58,
+          "n_cells": 9996,
+          "pair": [
+            6,
+            8
+          ],
+          "name_i": "1iuz_",
+          "name_j": "1kdi_"
+        },
+        {
+          "e_tp": 54.0,
+          "total_mass": 89.0,
+          "gold": 58,
+          "n_cells": 12240,
+          "pair": [
+            7,
+            8
+          ],
+          "name_i": "1paz_",
+          "name_j": "1kdi_"
+        }
+      ],
+      "per_pair_opt": null,
+      "per_pair_fsa_sps": null,
+      "msa_sp_g1": 0.9636015325670498,
+      "msa_tc_g1": 0.9137931034482759
+    },
+    {
+      "family": "BB40038",
+      "n_seqs": 4,
+      "n_pairs": 6,
+      "time_posteriors": 0.045326948165893555,
+      "micro_post": null,
+      "micro_hard": {
+        "e_tp": 312.0,
+        "total_mass": 570.0,
+        "gold": 342,
+        "n_cells": 65801
+      },
+      "micro_opt": null,
+      "micro_fsa_sps": null,
+      "per_pair_post": null,
+      "per_pair_hard": [
+        {
+          "e_tp": 53.0,
+          "total_mass": 105.0,
+          "gold": 57,
+          "n_cells": 11770,
+          "pair": [
+            0,
+            1
+          ],
+          "name_i": "1d9k_A",
+          "name_j": "1a7n_L"
+        },
+        {
+          "e_tp": 51.0,
+          "total_mass": 93.0,
+          "gold": 57,
+          "n_cells": 11330,
+          "pair": [
+            0,
+            2
+          ],
+          "name_i": "1d9k_A",
+          "name_j": "1tlk_"
+        },
+        {
+          "e_tp": 55.0,
+          "total_mass": 95.0,
+          "gold": 57,
+          "n_cells": 10890,
+          "pair": [
+            0,
+            3
+          ],
+          "name_i": "1d9k_A",
+          "name_j": "2ncm_"
+        },
+        {
+          "e_tp": 49.0,
+          "total_mass": 92.0,
+          "gold": 57,
+          "n_cells": 11021,
+          "pair": [
+            1,
+            2
+          ],
+          "name_i": "1a7n_L",
+          "name_j": "1tlk_"
+        },
+        {
+          "e_tp": 53.0,
+          "total_mass": 93.0,
+          "gold": 57,
+          "n_cells": 10593,
+          "pair": [
+            1,
+            3
+          ],
+          "name_i": "1a7n_L",
+          "name_j": "2ncm_"
+        },
+        {
+          "e_tp": 51.0,
+          "total_mass": 92.0,
+          "gold": 57,
+          "n_cells": 10197,
+          "pair": [
+            2,
+            3
+          ],
+          "name_i": "1tlk_",
+          "name_j": "2ncm_"
+        }
+      ],
+      "per_pair_opt": null,
+      "per_pair_fsa_sps": null,
+      "msa_sp_g1": 0.9122807017543859,
+      "msa_tc_g1": 0.8596491228070176
+    },
+    {
+      "family": "BB40045",
+      "n_seqs": 3,
+      "n_pairs": 3,
+      "time_posteriors": 0.07286834716796875,
+      "micro_post": null,
+      "micro_hard": {
+        "e_tp": 172.0,
+        "total_mass": 313.0,
+        "gold": 198,
+        "n_cells": 35857
+      },
+      "micro_opt": null,
+      "micro_fsa_sps": null,
+      "per_pair_post": null,
+      "per_pair_hard": [
+        {
+          "e_tp": 53.0,
+          "total_mass": 102.0,
+          "gold": 66,
+          "n_cells": 11877,
+          "pair": [
+            0,
+            1
+          ],
+          "name_i": "1gyo_A",
+          "name_j": "1wad_"
+        },
+        {
+          "e_tp": 65.0,
+          "total_mass": 106.0,
+          "gold": 66,
+          "n_cells": 11770,
+          "pair": [
+            0,
+            2
+          ],
+          "name_i": "1gyo_A",
+          "name_j": "1czj_"
+        },
+        {
+          "e_tp": 54.0,
+          "total_mass": 105.0,
+          "gold": 66,
+          "n_cells": 12210,
+          "pair": [
+            1,
+            2
+          ],
+          "name_i": "1wad_",
+          "name_j": "1czj_"
+        }
+      ],
+      "per_pair_opt": null,
+      "per_pair_fsa_sps": null,
+      "msa_sp_g1": 0.8686868686868687,
+      "msa_tc_g1": 0.803030303030303
+    }
+  ],
+  "corpus_post": null,
+  "corpus_hard": {
+    "micro": {
+      "e_tp": 5575.0,
+      "total_mass": 15432.0,
+      "gold": 6358,
+      "n_cells": 1713982
+    },
+    "n_families": 22,
+    "n_pairs_total": 187
+  },
+  "corpus_opt": null,
+  "corpus_fsa_sps": null
+}

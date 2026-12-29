@@ -1,0 +1,7 @@
+  [precompiled_v3_test] 213,930 records read (0s); counting on 8 workers
+  [precompiled_v3_test] chunk 8/32  pairs=53,402 skip=86 (2s)
+  [precompiled_v3_test] chunk 16/32  pairs=106,796 skip=180 (3s)
+  [precompiled_v3_test] chunk 24/32  pairs=160,187 skip=277 (4s)
+  [precompiled_v3_test] chunk 32/32  pairs=213,562 skip=368 (5s)
+  [max_run=700] dropped 78 match-runs / 59646 columns (run-factor only; substitution counts kept)
+PATH-CONDITIONED (summarised counts): n_pairs=213562 LL/pair=nan (indel nan, subst -671.8116)
