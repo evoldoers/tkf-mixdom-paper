@@ -48,10 +48,24 @@ It writes into the manuscript directory when one is present and into
 `python/experiments/figs/paper1_out/` otherwise; `PAPER1_DIR` overrides both.
 Every accuracy, likelihood and timing cell is read from a file committed here.
 
-Two rows do not regenerate, and say `--` rather than a number: the MixFrag-S
-F=2 and F=3 rows, whose `pathcond_mixfrags_F{2,3}_nobali_1620` scores are in
-no committed file, and d1f1's three L-BFGS cells. The published tables carry
-those values from runs whose outputs were not kept.
+`models_table.tex` and `paired_tests.json` regenerate byte for byte against
+the versions in the paper. Two tables do not, and the cells that differ say
+`--` rather than a number:
+
+- `tails_table.tex`, four lines: the MixFrag-S F=2 and F=3 accuracy cells.
+- `decoding_table_body.tex`, twenty lines: the annealing and C20 rows of four
+  models, plus the bold and underline marks that move when fewer values
+  compete for best and second.
+
+Those cells are scored from per-entry files that were never committed to any
+repository, so no checkout reproduces them. The published tables carry them
+from runs whose outputs were not kept. Everything else in all four tables is
+read from a file committed here.
+
+352 of those per-entry result files had been committed and were then deleted,
+on 2026-11-18, when paper 1 moved between repositories. They were recovered
+from history on 2026-12-28, which is what took `models_table.tex` from every
+data column blank to byte identical.
 
 ## Related
 
