@@ -80,12 +80,22 @@ actually run, not a reconstruction, and commit the alignments beside the
    TODO. `QUERY` is record 0 of all four files and is one of the 32, so taking
    the first 32 is a coherent guess, but it is a guess.
 2. **The command that aligned them**, writing `msa/<job>.md2.aln.fa`.
-   TODO. The model is `d5f1`, as `config.json` and every result's `params`
-   field record; d2f1 is the library's alignment recommendation but d5f1 is its
-   visualization one, which is what this figure is.
+   TODO, **including which model did it**, which nothing here records. The
+   paper uses d2f1 throughout for alignment, so that is the likely answer, but
+   it is not written down anywhere in this directory.
 3. **The `msa_indel_posterior.py --toplevel` command line** that turned the
    alignment into `msa/<job>_d5f1_corr.json`.
-   TODO.
+   TODO. This step is the one whose model *is* recorded: every result's
+   `params` field names `mixdom_d5f1.npz`.
+
+The figure therefore spans both halves of the library's documented split, and
+the two steps take different models: d2f1 is what paper 1 recommends for
+alignment, d5f1 what it recommends for imputing rates to colour by, because
+d5f1 resolves more than two rate regimes. An earlier version of this section
+read `config.json`'s `"model": "d5f1"` as naming the aligner. It does not:
+`run.sh` passes it to `paint.py`, which uses it only to build the filename
+`<job>_<model><suffix>.json`, so it selects an annotation JSON and says nothing
+about how the alignment was made.
 
 A candidate for (1) and (2) is checkable before it is scored, because the
 committed results pin the alignment width and the partition function. The
