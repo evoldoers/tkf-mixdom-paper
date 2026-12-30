@@ -61,11 +61,58 @@ boost, so an unrelocated bottle can be made to work by rewriting the
 is `indel`. `column_rate` is per alignment column and is longer, so
 `paint.py` stops on a length assertion rather than mapping it wrongly.
 
+## Where the alignment comes from
+
+**Unrecorded, and being redone.** This is the one step of the chain whose
+command was never written down, and the four panels in the published figure
+were computed from files that no longer exist: each result JSON names its input
+as `<scratch>/msa/<job>.md2.aln.fa` in a session scratch directory on a Mac,
+which has since been cleaned. Nothing here regenerates them, and the saved
+results carry no sequence names: every array in the annotation JSON is per
+alignment column, per query residue, or per domain type, so which 32 of the 50
+homologues were used cannot be read back out.
+
+Three things need filling in. Please replace each `TODO` with the command
+actually run, not a reconstruction, and commit the alignments beside the
+`.fa` files:
+
+1. **How 32 sequences were chosen from the 50 in `msa/<job>.fa`.**
+   TODO. `QUERY` is record 0 of all four files and is one of the 32, so taking
+   the first 32 is a coherent guess, but it is a guess.
+2. **The command that aligned them**, writing `msa/<job>.md2.aln.fa`.
+   TODO. The model is `d5f1`, as `config.json` and every result's `params`
+   field record; d2f1 is the library's alignment recommendation but d5f1 is its
+   visualization one, which is what this figure is.
+3. **The `msa_indel_posterior.py --toplevel` command line** that turned the
+   alignment into `msa/<job>_d5f1_corr.json`.
+   TODO.
+
+A candidate for (1) and (2) is checkable before it is scored, because the
+committed results pin the alignment width and the partition function. The
+`d5f1.npz` card inside the library is unchanged, so a candidate can be matched
+against these with the old model first, which separates the choice of
+sequences from the choice of model instead of varying both at once:
+
+| panel  | n_seqs | n_cols | n_query_residues | log_Z                |
+|--------|--------|--------|------------------|----------------------|
+| spike  | 32     | 1347   | 1273             | -10003.791407077224  |
+| ha     | 32     | 568    | 566              | -4772.210096479729   |
+| env    | 32     | 988    | 856              | -21367.287208830221  |
+| capsid | 32     | 557    | 500              | -7848.239785281451   |
+
+`log_Z` equals `log_Z_backward` to the last digit in all four, so these are
+converged values rather than rounded ones, and `n_cols` alone rules a candidate
+out without scoring it.
+
 ## Inputs not kept here
 
 The mmCIF files (about 55 MB) are public and are not committed; `run.sh`
-gives the fetch command. The annotation JSONs come from
-`msa_indel_posterior.py` and are not committed either.
+gives the fetch command.
+
+The annotation JSONs **are** committed, in `msa/`, along with the 50 unaligned
+homologues per panel. This section said they were not; they went in with
+92cb4db and `paint.py` reads them from there, which is why the figure redraws
+without rerunning the posterior.
 
 ## Credit
 

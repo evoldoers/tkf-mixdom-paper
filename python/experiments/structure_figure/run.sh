@@ -1,6 +1,11 @@
 #!/bin/sh
 # Rebuild Figure 7 end to end. One optional argument: the directory holding
-# the annotation JSONs (default ../../../python/experiments/figures/msa).
+# the annotation JSONs (default ./msa, beside this script, which is where they
+# are committed; this line named ../../../python/experiments/figures/msa, which
+# is not what the MSA= line below defaults to and is not where they live).
+#
+# What this script does NOT do is build the alignment those JSONs came from:
+# see "Where the alignment comes from" in README.md, which is a TODO.
 #
 #   paint   rates from <job>_<model><suffix>.json into PDB B-factors
 #   render  one PyMOL image per panel, recording the camera in config.json
